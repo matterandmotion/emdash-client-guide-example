@@ -1,0 +1,68 @@
+---
+title: Lists of entries
+description: Find, filter and act on the entries in a collection.
+sidebar:
+  order: 5
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+**Content › Pages** is a list of every page. The list works the same way for any collection.
+
+<Screen name="start/pages-list" alt="The Pages list with the All and Trash tabs, filters and the Add New button" />
+
+## The tabs
+
+- **All** shows the entries that are not in the trash.
+- **Trash** shows the entries that have been moved there. From **Trash** you can **Restore** an
+  entry or, as an administrator, **Delete permanently**.
+
+The site has one collection, **Pages**, and no languages, so there is no language picker.
+
+## Find an entry
+
+- Type in **Search pages…** to match the title, address and searchable fields.
+- **All statuses** narrows the list to published, draft, scheduled or another state.
+- **All authors** and **All bylines** narrow it to the people who own or wrote an entry. This site
+  does not use bylines.
+- **Created** changes the sort and the date column.
+- **Date range** limits the list to a period.
+
+## What the status column means
+
+| Label | Meaning |
+| --- | --- |
+| **Published** | Visitors see this version. |
+| **Pending changes** | The page is published, and someone has changes waiting. Publish them to show them. |
+| **Scheduled** | The page will go live at the time shown on the **Calendar**. |
+| **Draft** | The page has never been published. Visitors cannot see it. |
+
+A page can show more than one label at once, such as **Published** with **Pending changes**.
+
+## Each row
+
+Each row shows the title, status and date. Select the title to edit the entry. The **…** menu has:
+
+- **Edit**
+- **Move to trash**
+- **View published**
+- **Duplicate**
+
+The status labels are explained in [What the status labels
+mean](/help/troubleshooting/#what-the-status-labels-mean).
+
+## Select several
+
+Tick the boxes at the left of the rows to select entries. The bulk actions appear above the list.
+You can publish, return to draft or move several entries to the trash at once. Bulk **Publish**
+and **Set to draft** ask for confirmation first. Moving to the trash is reversible; permanent
+deletion from **Trash** is not.
+
+## Add a page
+
+Select **Add New** to create an entry. The first save creates it as a draft, and the editor gives
+it a permanent address. See [Saving and drafts](/start/saving-and-publishing/#drafts) and
+[Publishing](/start/saving-and-publishing/#publishing).
+
+The number of entries per page is at the bottom: 20, 50 or 100. The **Trash** tab keeps entries
+until an administrator deletes them permanently.

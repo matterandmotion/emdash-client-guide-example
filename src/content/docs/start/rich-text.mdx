@@ -1,0 +1,62 @@
+---
+title: Writing in a rich text field
+description: "Formatting text in the Body of a Text block: headings, lists, links and images."
+sidebar:
+  order: 7
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+This website has one rich text field: the **Body** of the **Text** block. It works like a text
+editor: you write, select words, and format them from a toolbar.
+
+**In the admin:** a page's **Content**, a **Text** block, then **Body**
+
+<Screen name="start/rich-text" alt="The Text block on the About page, with the Body field's toolbar and formatted text" />
+
+## Write and format
+
+- Press Enter to start a new paragraph.
+- Select some text to format it. The toolbar offers bold, italic, underline, strikethrough and
+  code, a heading level, a bullet or numbered list, a quote and an image.
+- The **H** button sets a heading level. Use it for the headings inside a long page; the block's
+  own **Headline** field already shows as the main heading.
+
+The website shows headings in its serif typeface, bold text in a heavier weight, lists with
+bullets or numbers, and quotes with a line at the side. The text sits in a single readable column,
+so long pages stay easy to scan.
+
+## Add a link
+
+1. Type the words you want to link, such as "Talk to us".
+2. Select them.
+3. Choose **Add link** in the toolbar and enter the address.
+
+A link to another page of this site starts with a `/`, such as `/contact`. An email link starts
+with `mailto:`. Links appear underlined on the website.
+
+:::tip
+Type the words first, then select them. If you add the link at an empty cursor and type
+afterwards, the link ends at the first space.
+:::
+
+## Insert a block with a slash
+
+On a new line, type `/`. A menu opens where you can search for what to insert: a paragraph, a
+heading, a bullet or numbered list, a quote, an image, a table or a code block. Choose one with
+the arrow keys and Enter, or select it.
+
+<Screen name="start/slash-menu" alt="The menu that opens after typing a slash in the Body field" />
+
+Images you insert go into the media library, the same as pictures added to any other field. See
+[The media library](/media/library/).
+
+## What you should know
+
+- **Body** is required: a Text block cannot be saved while it is empty.
+- Formatting is saved with the page as a draft. Visitors see it only after you publish. See
+  [Saving and publishing](/start/saving-and-publishing/).
+- The website decides how each format looks. You cannot choose a colour or a font, which keeps
+  every page consistent. For a change to the look, email developer@example.com.
+- Other blocks use plain **Text** fields instead of rich text. There, leave a blank line between
+  paragraphs. See [The kinds of field this site uses](/start/field-kinds/).

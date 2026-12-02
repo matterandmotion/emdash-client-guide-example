@@ -1,0 +1,54 @@
+---
+title: Lists of rows
+description: Add, open, reorder and remove the rows of a list, such as pricing plans or FAQ questions.
+sidebar:
+  order: 9
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Several blocks hold a list of rows: the plans in Pricing, the questions in FAQ, the cards in
+Features, and so on. Each row is one item, with its own fields.
+
+**In the admin:** open the block, then find its list, such as **Plans** or **Questions**
+
+<Screen name="start/repeater" alt="The FAQ block with three questions closed and one opened to show its Answer" />
+
+## Open a row
+
+A closed row shows a summary of what is in it, such as the plan's name and price. Select the row
+to open it and see its fields.
+
+## Add a row
+
+1. Scroll to the end of the list.
+2. Select **Add item**.
+3. Fill in the new row's fields.
+
+<Screen name="start/repeater-add" alt="The Questions list with Add item underneath" />
+
+## Reorder and remove
+
+- Drag the handle at the left of an open row to move it.
+- Open the row's **⋯** menu to remove it.
+
+The website shows the rows in the order of the list.
+
+## Limits
+
+A list takes a fixed number of rows. You cannot add more than the maximum, and the page needs at
+least the minimum in each list before it can be saved.
+
+| Block | List | Rows |
+| --- | --- | --- |
+| [Pricing](/blocks/pricing/) | Plans | 1 to 3 |
+| [Stats](/blocks/stats/) | Stats | 1 to 6 |
+| [Contact options](/blocks/contact-options/) | Contact options | 1 to 6 |
+| [Features](/blocks/features/) | Features | 1 to 12 |
+| [Testimonials](/blocks/testimonials/) | Testimonials | 1 to 12 |
+| [FAQ](/blocks/faq/) | Questions | 1 to 12 |
+| [Logo wall](/blocks/logo-wall/) | Logos | 1 to 24 |
+
+Fields marked required, such as a plan's name and price, must be filled in before the page can
+be saved. While something is missing, the editor shows an **N to fix** button that takes you to
+the field.

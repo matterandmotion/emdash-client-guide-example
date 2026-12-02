@@ -1,0 +1,48 @@
+---
+title: FAQ
+description: A list of questions that visitors open one at a time.
+sidebar:
+  order: 5
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The FAQ block is a list of questions. Each question is closed until a visitor selects it, and its
+answer opens underneath.
+
+**In the admin:** a page's **Content**, block **FAQ**
+
+<Screen name="blocks/faq" alt="The FAQ section on the home page: a headline, a short text and five closed questions" />
+
+## What to put in it
+
+- **Headline** is the section's heading, such as "Questions, answered."
+- **Subheadline** is the short text beside or under it.
+- Each row of **Questions** is one **Question** with its **Answer**. Leave a blank line between
+  paragraphs of an answer.
+
+<Fields block="marketing_faq" />
+
+<Fields block="marketing_faq" rows="items" />
+
+## Add or change a question
+
+1. Open the **FAQ** block.
+2. Select a question's row to change it, or **Add item** to add one at the end.
+3. Fill in **Question** and **Answer**.
+4. Publish the page.
+
+The questions show in the order of the list. Drag a row to move it.
+
+## When a field is empty
+
+- Without a **Headline** or **Subheadline**, the questions start the section.
+- A question needs both its **Question** and its **Answer** before the page can be saved.
+
+## Good to know
+
+- A block holds 1 to 12 questions.
+- Only one question is open at a time: opening one closes the others in the same block.
+- Keep answers short. A few sentences is easier to read in a list.
+- The layout is fixed. Email developer@example.com to change it.

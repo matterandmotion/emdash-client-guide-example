@@ -1,0 +1,56 @@
+---
+title: Going back to an earlier version
+description: See the saved versions of a page, and restore an older one.
+sidebar:
+  order: 13
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Every save of a page is kept as a version. You can look at an earlier version and bring it back.
+
+**In the admin:** a page's editor, then the **Revisions** panel
+
+<Screen name="start/editor-revisions" alt="The Revisions panel with two versions: the current one, and the published one" width={420} />
+
+## Open the list
+
+In the editor's settings panel, select **Revisions** to open it. The versions are grouped by day,
+newest first. Each one shows its time and who edited it. A version that no signed-in person
+saved, such as content imported into the website, shows **Unknown author**.
+
+- **Current version** marks what is open in the editor now.
+- **Published** marks the version visitors see.
+
+The list shows the 20 newest versions. Select **Show older versions** for the rest.
+
+A run of automatic saves leaves one version, not one per pause. Selecting **Save** always keeps a
+version.
+
+## Look at a version
+
+1. Select a version in the list.
+2. The editor shows it read-only. Text that was added is highlighted, and text that was removed
+   is struck through.
+3. Select a change in the list under the version to jump to it, or turn off **Show changes** to
+   read the text plainly.
+
+While a version is open you cannot save or publish, and your own unsaved changes wait for you.
+Select the **×** (**Back to editing**) or press Esc to return to them.
+
+## Restore a version
+
+1. Open the version you want.
+2. Select **Restore** in the bar.
+
+Restoring copies that version into a new draft at the top of the list. Your previous draft stays
+in the list too, so nothing is lost. Visitors keep seeing the published version until you select
+**Publish changes**. See [Publishing](/start/saving-and-publishing/#publishing).
+
+If the version is the same as the one in the editor, the button reads **Same as current version**
+and there is nothing to restore.
+
+:::tip
+Restoring is also the way to undo a change that is already live: open the version marked
+**Published** from before the change, restore it, then publish.
+:::

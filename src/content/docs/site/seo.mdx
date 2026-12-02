@@ -1,0 +1,60 @@
+---
+title: Search engine details of a page
+description: The SEO panel of a page, and what the website uses when it is empty.
+sidebar:
+  order: 2
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Each page has an **SEO** panel. It controls what search engines and social media show for the
+page.
+
+**In the admin:** a page's editor, then the **SEO** panel
+
+<Screen name="site/entry-seo" alt="The SEO panel of the Pricing page: OG Image, SEO Title, Meta Description, Canonical URL and Hide from search engines" width={420} />
+
+## The fields
+
+- **OG Image** is the picture shown when the page is shared. A wide picture of 1200 × 630 works
+  best.
+- **SEO Title** replaces the page's title in search results and shared links.
+- **Meta Description** is the summary under the title in search results. Aim for one or two
+  sentences, within the 160 characters the panel counts.
+- **Canonical URL** tells search engines which address is the original, when the same content is
+  available at more than one.
+- **Hide from search engines** asks search engines to leave the page out.
+
+## What the website uses when they are empty
+
+| Panel field | When empty, the website uses |
+| --- | --- |
+| **Meta Description** | The **Subheadline** of the page's first Hero, then the site **Tagline** |
+| **OG Image** | The photo of the page's first Hero, then the **Default Social Image** from Settings › SEO |
+| **SEO Title** | The page's **Title**. On the home page, the site name |
+
+In the browser tab, the page title and the site name are joined by the **Title Separator** from
+Settings › SEO, such as "Pricing — Halden".
+
+:::tip
+For most pages, a well-written Hero subheadline and photo are enough. Fill in the **SEO** panel
+when you want search results to say something different from what is on the page.
+:::
+
+## Hide a page from search engines
+
+Turn on **Hide from search engines** for a page that should exist but not be listed, such as a
+thank-you page. The page asks search engines not to list it and leaves the website's sitemap.
+Anyone with the address can still open it.
+
+## Site-wide settings
+
+**Title Separator**, **Default Social Image**, **Search Engine Verification** and `robots.txt`
+are under **Settings › SEO**. See [Site settings](/site/settings/#seo).
+
+## Good to know
+
+- The website makes a sitemap of its published pages at `/sitemap.xml` and a `robots.txt`
+  automatically. You do not need to make them.
+- SEO changes are saved with the page and show after you publish.
+- Search engines take days or weeks to pick up a change. Check the page itself first.

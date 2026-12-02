@@ -1,0 +1,51 @@
+---
+title: Features
+description: A grid of cards, each with an icon, a title and a short text.
+sidebar:
+  order: 2
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Features block shows a set of cards in a grid. Each card has an icon, a title and a short
+text.
+
+**In the admin:** a page's **Content**, block **Features**
+
+<Screen name="blocks/features" alt="The Features section on the home page: a label, a headline, a muted second sentence and six cards" />
+
+## What to put in it
+
+- **Headline** is the first sentence, in dark type.
+- **Second sentence (shown muted after the headline)** is shown in a lighter colour straight
+  after the headline. Leave it empty for a single-sentence headline.
+- **Label above headline** is the small word or phrase above, such as "Platform".
+- Each row of **Features** is one card. Its **Icon** comes from a fixed list; its **Title** and
+  **Description** are the card's text.
+
+<Fields block="marketing_features" />
+
+<Fields block="marketing_features" rows="features" />
+
+## Change a card
+
+1. Open the **Features** block, then the **Features** list.
+2. Select a card's row to open it.
+3. Change the **Icon**, **Title** or **Description**.
+4. Publish the page.
+
+To add a card, select **Add item** at the end of the list. To change the order, drag a row by its
+handle. See [Lists of rows](/start/lists-of-rows/).
+
+## When a field is empty
+
+- Without a **Label above headline**, the headline starts the section.
+- Without a second sentence, only the headline shows.
+- A card needs its **Title** and **Description**; the page cannot be saved without them.
+
+## Good to know
+
+- A block holds 1 to 12 cards. Six fill two rows on a wide screen.
+- Keep each description to one or two sentences. Longer text makes the cards uneven.
+- The grid, the card style and the icons are fixed. Email developer@example.com for a new icon.

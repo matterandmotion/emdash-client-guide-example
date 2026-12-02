@@ -1,0 +1,61 @@
+---
+title: Logo wall
+description: A scrolling row of customer or partner logos, with or without logo files.
+sidebar:
+  order: 6
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Logo wall shows a row of company names or logos, with a short line of text above them.
+
+**In the admin:** a page's **Content**, block **Logo wall**
+
+<Screen name="blocks/logo-wall" alt="The Logo wall section on the home page, standing still: a line of text and six company names set in different type styles" />
+
+On the website, the row moves slowly sideways. The picture shows it standing still.
+
+## What to put in it
+
+- **Section label (small text above the logos)** is the line above the row, such as "Trusted by
+  property, hospitality and campus teams".
+- Each row of **Logos** is one company. **Company name** is required. **Logo** is an image.
+
+<Fields block="marketing_logos" />
+
+<Fields block="marketing_logos" rows="logos" />
+
+## Add a company
+
+1. Open the **Logo wall** block.
+2. Select **Add item** at the end of the **Logos** list.
+3. Type the **Company name**. Leave **Logo** empty to show the name as text.
+4. To show a logo file instead, choose it under **Logo**.
+5. Publish the page.
+
+## Logos without a file
+
+A company with no **Logo** shows its name in one of six text styles. This keeps the row looking
+designed while you collect logo files.
+
+## Logo files
+
+A logo image shows in a single colour, 28 pixels tall. Use a simple logo that reads at that size,
+on a transparent background.
+
+## When a field is empty
+
+- Without a **Section label**, the row starts the section.
+- Without a **Logo**, the name shows as text.
+- A row needs its **Company name** before the page can be saved.
+
+## Good to know
+
+- A block holds 1 to 24 logos.
+- The row scrolls slowly and pauses when a visitor points at it. There is also a pause button,
+  for keyboards and touch screens.
+- Visitors whose device asks for less motion see the logos standing still, centred and wrapped
+  onto more lines if needed, without the pause button.
+- The order of the logos is the order of the rows.
+- The text styles and the scroll speed are fixed. Email developer@example.com to change them.

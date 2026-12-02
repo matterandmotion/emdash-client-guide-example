@@ -1,0 +1,83 @@
+---
+title: Home
+description: "The home page: what is on it, where to change each part, and what must not be touched."
+sidebar:
+  order: 2
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+**Address:** `/`
+
+**In the admin:** **Content › Pages**, entry **Home**
+
+<Screen name="pages/home" alt="The top of the home page: the header, the announcement, the headline, two buttons and a photo" />
+
+The home page is the website's front page. Its sections, top to bottom:
+
+| Part on the page | Block | Section ID | Where to change it |
+| --- | --- | --- | --- |
+| Announcement, headline, buttons and large photo | Hero | none | [Hero](/blocks/hero/) |
+| "Trusted by…" and the row of logos | Logo wall | none | [Logo wall](/blocks/logo-wall/) |
+| "One platform for every building" and six cards | Features | `platform` | [Features](/blocks/features/) |
+| "See every kilowatt, room by room" with a photo | Text and image | `monitoring` | [Text and image](/blocks/text-and-image/) |
+| "Plan the path to net zero" with a photo | Text and image | `planning` | [Text and image](/blocks/text-and-image/) |
+| Large numbers on a dark panel | Stats | none | [Stats](/blocks/stats/) |
+| Customer quotes | Testimonials | `customers` | [Testimonials](/blocks/testimonials/) |
+| "Questions, answered" | FAQ | `faq` | [FAQ](/blocks/faq/) |
+| "See what your buildings could save" | Call to action | none | [Call to action](/blocks/call-to-action/) |
+
+<Screen name="pages/admin-home" alt="The Home entry in the editor, with the Hero block open" />
+
+## The top of the page
+
+<Screen name="blocks/hero" alt="The Hero section of the home page" />
+
+The Hero holds the announcement link, the headline, the short text under it, two buttons and the
+photo. To change it:
+
+1. Open **Home** and select the **Hero** block.
+2. Change **Headline** or **Subheadline**.
+3. For the buttons, change the **Primary button text** and its **Link** together, and the same
+   for the secondary button.
+4. For the photo, select **Image** and choose another picture from the media library. The
+   **Image caption** shows in a chip at the corner of the photo.
+5. Select **Publish changes**.
+
+The photo is cropped to a wide strip on large screens and to a square on phones, so choose a
+picture that still works when its edges are cut off. See [Preparing images](/media/preparing-images/).
+
+## The sections in the middle
+
+<Screen name="blocks/features" alt="The Features section of the home page" />
+
+Each section is its own block. Open the block you want to change; its article explains the fields.
+The order of the sections is the order of the blocks. Drag a block to move it. See [Building a
+page from blocks](/start/blocks/).
+
+## Menu links to sections
+
+The header links **Platform**, **Monitoring** and **Customers**, and some footer links, jump to
+sections of this page. They use the **Section ID** of each block, such as `platform`.
+
+:::caution[Change both together]
+If you change a block's **Section ID**, the menu link that points at the old one stops working.
+Update the link under **Menus** at the same time. See [Menus](/site/menus/).
+:::
+
+## What is fixed
+
+The header, the footer and the footer's **Light / Dark / System** switch are part of the design.
+The footer shows the site name, the tagline and the three footer menus, which you can change under
+[Settings](/site/settings/) and **Menus**.
+
+## Good to know
+
+:::caution[Never take Home off the site]
+Keep the **Home** entry published, with the address `home`. Without it, the front page shows only
+the site name and tagline.
+:::
+
+- Changes show on the website only after you publish.
+- The first Hero's short text is also used as the page's description for search engines, unless
+  you fill in the **SEO** panel. See [Search engine details of a page](/site/seo/).

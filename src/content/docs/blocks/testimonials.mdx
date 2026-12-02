@@ -1,0 +1,50 @@
+---
+title: Testimonials
+description: "Customer quotes: one shown large, the rest in cards."
+sidebar:
+  order: 3
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Testimonials block shows customer quotes. The first quote is shown large, with a coloured
+quotation mark; the others sit in cards below it.
+
+**In the admin:** a page's **Content**, block **Testimonials**
+
+<Screen name="blocks/testimonials" alt="The Testimonials section on the home page: a large quote and two smaller quote cards" />
+
+## What to put in it
+
+- **Section label** is the small text above the quotes, such as "Customers".
+- Each row of **Testimonials** is one quote. **Quote** and **Author name** are required.
+  **Role or title** and **Company** show under the name.
+- **Avatar** is the round picture beside the quote. When it is empty, the author's initials show
+  instead.
+
+<Fields block="marketing_testimonials" />
+
+<Fields block="marketing_testimonials" rows="testimonials" />
+
+## Add or change a quote
+
+1. Open the **Testimonials** block.
+2. Select an existing row to change it, or **Add item** to add one at the end.
+3. Fill in **Quote**, **Author name**, **Role or title** and **Company**.
+4. Publish the page.
+
+The first row in the list is the large quote. Drag a row to the top to make it the featured one.
+
+## When a field is empty
+
+- Without an **Avatar**, initials show in a circle. Leave it empty when you have no photo.
+- Without a **Role or title** or **Company**, only the name shows.
+- Without a **Section label**, the quotes start the section.
+
+## Good to know
+
+- A block holds 1 to 12 quotes.
+- Only add a portrait of a real customer who agreed to be quoted. Never use a stock photo of a
+  person next to a made-up name.
+- The layout is fixed. Email developer@example.com to change it.

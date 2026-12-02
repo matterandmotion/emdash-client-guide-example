@@ -1,0 +1,51 @@
+---
+title: The kinds of field this site uses
+description: What each kind of field in the editor does, and how the website shows it.
+sidebar:
+  order: 4
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The editor builds itself from the page's content model. Each field's label says what it wants;
+the field's kind decides how you type into it.
+
+<Screen name="pages/admin-home" alt="The Home entry with its Title field and the Hero block's fields" />
+
+## The kinds on this site
+
+| Kind in the field tables | What it looks like | How the website uses it |
+| --- | --- | --- |
+| **Short text** | A single-line box. | One line. Long text stays on one line unless the field says otherwise. |
+| **Text** | A taller box. | Paragraphs. Leave a blank line between paragraphs; a single line break stays part of the same paragraph. |
+| **Rich text** | A block editor with a formatting toolbar. | Headings, lists, links, quotes and images, formatted as you set them. |
+| **Web address** | A box for a link. | A link to a page, an email address or a phone number. Use a `/` path, `https://`, `mailto:`, `tel:` or `#`. |
+| **Choice** | A drop-down list. | One of the named options, such as an icon. |
+| **Image** | An image picker. | The selected photo, cropped to the shape the design needs. |
+| **Tick box** | A switch. | A setting that is either on or off, such as **Center the layout**. |
+| **List of rows** | A set of rows, with **Add item** and a handle on each. | A repeating group, such as the plans in Pricing or the questions in FAQ. |
+| **Blocks** | A stack of section blocks. | The page's sections, in order. The **Content** field of every page is this kind. |
+
+This site has no number, date, file or entry-link fields.
+
+## Hints in the labels
+
+The labels carry the rules, because the site has no separate help text. Some examples:
+
+- **Description (leave a blank line between paragraphs)** — the blank line makes a new paragraph.
+- **Features (one per line)** — each line is a separate tick in a pricing plan.
+- **Link (starts with /, https://, mailto:, tel: or #)** — the link must start with one of those.
+- **Section ID (lowercase, for links like /#pricing)** — the name a menu link can jump to.
+
+## Empty fields
+
+An empty field usually means the part disappears. A few have a fallback:
+
+- An empty Hero image shows no photo; the headline and buttons remain.
+- A testimonial without an avatar shows the person's initials.
+- An empty logo image shows the company name as a text wordmark.
+- A page's meta description and share image fall back to its first Hero, then to the site
+  settings.
+
+The block articles say what happens for each block, and the [SEO
+article](/site/seo/) covers the fallbacks for search and sharing.

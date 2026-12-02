@@ -1,0 +1,95 @@
+---
+title: The media library
+description: Upload, find, edit and delete the pictures the website uses.
+sidebar:
+  order: 1
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The media library holds every picture on the website. Upload a picture once, then use it on any
+page.
+
+**In the admin:** **Media**
+
+<Screen name="media/library" alt="The Media Library with four photos in a grid, and Upload Files and Add new folder at the top" />
+
+## Upload a picture
+
+1. Select **Upload Files**.
+2. Select **Browse files** and choose one or more pictures, or drag them onto the box.
+3. Leave the box open while they upload. Each row shows **Queued**, **Uploading**, **Complete**
+   or **Upload failed**.
+4. Select **Done**.
+
+A failed upload shows its reason and a retry button. See [Preparing images](/media/preparing-images/)
+for sizes and formats.
+
+You can also upload while you edit: in an image field, or in a rich text field, the picture
+picker offers **Upload files** too.
+
+## Find and organise
+
+- Type in **Search by filename…** to find a file.
+- **All types** narrows the list to images, documents, video or audio.
+- The two buttons at the top right switch between grid view and list view.
+- **Add new folder** makes a folder in the Main library. Drag a file onto a folder to move it, or
+  open the file and change its **Location**.
+
+## A file's details
+
+Select a picture to open its details.
+
+<Screen name="media/file-details" alt="The details of a photo: a preview, its size and dimensions, and fields for filename, alt text and caption" />
+
+- **Filename** is its name in the library.
+- **Alt Text** describes the picture for people who cannot see it. Write what the photo shows,
+  such as "Concrete atrium with round skylights".
+- **Caption** is optional. A caption belongs to the place the picture is used, so you usually set
+  it in the block instead, such as **Image caption** on a Hero.
+
+### Edit image
+
+<Screen name="media/edit-image" alt="The Edit image tab of a photo, with Crop and Focal point, an aspect ratio list and save buttons" />
+
+- **Crop** cuts the picture down. Choose **Original**, **Freeform**, **Square** or a fixed
+  ratio, then move and resize the frame.
+- **Focal point** marks the part that must stay visible when the design crops the picture. Drag
+  the marker onto it, check the previews, and save.
+
+**Create cropped copy** saves the result as a new file and leaves the original. **Replace
+original** changes the picture everywhere it is used and cannot be undone. Prefer the copy.
+
+### Used in
+
+<Screen name="media/used-in" alt="The Used in tab of a photo, listing the Home page" />
+
+**Used in** lists the pages that use the file. Check it before you delete or replace a picture.
+
+## Replace a picture everywhere
+
+If the same photo is used on several pages and you want a new version of it everywhere, open it
+and select **Replace image**. Choose a file in the same format: a JPEG replaces a JPEG. The name,
+address and alt text stay, so every page that uses it shows the new picture.
+
+:::caution[Replacing cannot be undone]
+The old file is not kept. Visitors may see the old picture for a short while from their browser's
+cache.
+:::
+
+To change a picture on one page only, change it in the block instead.
+
+## Delete a picture
+
+Open the file and select **Delete**.
+
+:::caution[There is no trash for files]
+Deleting a picture cannot be undone. Pages that use it show a broken image. Check **Used in**
+first, and change those pages before you delete.
+:::
+
+## Use a picture on a page
+
+In a block's image field, select the current picture or the empty box, then choose a file from
+the picker. The page keeps only a link to the file: changing the file's alt text in the library
+does not change the alt text saved with the page. Select the picture again to copy the new text.

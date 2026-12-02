@@ -1,0 +1,76 @@
+---
+title: The entry editor
+description: "The parts of the page editor: the fields, the settings panels and the bar at the top."
+sidebar:
+  order: 6
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Every page is edited on the same screen. The page's fields are on the left, its settings are in
+the panel on the right, and the bar at the top holds the view and publishing controls.
+
+**In the admin:** **Content › Pages**, then select a page.
+
+<Screen name="start/editor" alt="The Home entry: Title and Content on the left, blocks listed closed, and the Publish and URL panels on the right" />
+
+## The fields
+
+A page has two fields:
+
+- **Title** — the page's name. It shows as the heading when the page has no Hero block, and in
+  the browser tab.
+- **Content** — the page's sections, as a list of blocks. Select **Expand all** or
+  **Collapse all** to open or close every block, and select a block's header to open that one.
+
+A closed block shows its type, its first filled-in text field, and a small picture if it has a
+photo. See [Building a page from blocks](/start/blocks/).
+
+## The bar at the top
+
+From left to right:
+
+- The breadcrumb, **Pages › Home**. Select **Pages** to go back to the list.
+- **Live View** opens the page as visitors see it now.
+- **Preview draft** opens the page with your unpublished changes. It reads **Preview** when the
+  page has none.
+- **Publish changes** makes your changes live. On a page with no unpublished changes this button
+  reads **Unpublish Page** instead.
+- The button at the right end hides the settings panel, to give the page the full width. Select
+  it again to bring the panel back. Each browser remembers your choice.
+
+## The settings panel
+
+The panel on the right holds these sections:
+
+- **Publish** shows what visitors see and what is waiting. See [Saving and
+  publishing](/start/saving-and-publishing/).
+- **URL & language** holds the page's address (**Slug**) and its language. The site is English
+  only, so **Content language** is always English.
+- **Ownership** names the person who looks after the entry. It changes who may edit the page;
+  it is not shown on the website.
+- **Bylines** credits authors. This website does not show bylines, so you can leave it empty.
+- **SEO** holds the search engine and share details. See [Search engine details of a
+  page](/site/seo/).
+- **Revisions** lists the saved versions. See [Going back to an earlier
+  version](/start/revisions/).
+
+<Screen name="start/editor-url" alt="The URL and language panel with the Slug field showing pricing" width={420} />
+
+## The address of a page
+
+**Slug** is the last part of the page's address: the Pricing page has the slug `pricing` and the
+address `/pricing`. A new page gets its slug from its title. You can change it before the first
+publish, or later.
+
+:::caution[Changing an address breaks links]
+When you publish a changed slug, the page moves to its new address. The website then sends
+visitors from the old address to the new one, but anyone who copied the old link into an email or
+a document still uses the old one. Tell the team when you change an address.
+:::
+
+## Editing safely
+
+Your changes save as a draft by themselves and stay off the website until you publish them. If
+someone else has the same page open, the editor warns you before you overwrite each other's
+work. See [Two people on the same page](/start/edit-locks/).

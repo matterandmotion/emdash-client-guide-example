@@ -1,0 +1,62 @@
+---
+title: Pricing
+description: Up to three plans side by side, each with a price, a feature list and a button.
+sidebar:
+  order: 4
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Pricing block shows one to three plans side by side. Each plan has a name, a price, a
+description, a list of features and a button.
+
+**In the admin:** a page's **Content**, block **Pricing**
+
+<Screen name="blocks/pricing" alt="The Pricing block on the Pricing page: three plans, the middle one dark with a Most popular badge" />
+
+## What to put in it
+
+- **Headline** is a heading for the section. On the Pricing page it is empty, because the Hero
+  holds the heading.
+- Each row of **Plans** is one plan:
+  - **Plan name** and **Price** are required.
+  - **Period** is the small text after the price, such as "/building/month".
+  - **Description** is the text under the price.
+  - **Features** is the tick list. Put one feature on each line.
+  - **Button text** and **Button link** make the plan's button.
+  - **Highlight this plan** puts the plan on a dark panel.
+  - **Badge text** is the small label in the plan's corner, such as "Most popular".
+
+<Fields block="marketing_pricing" />
+
+<Fields block="marketing_pricing" rows="plans" />
+
+## Change a price
+
+1. Open the **Pricing** block, then **Plans**.
+2. Select the plan's row to open it.
+3. Change **Price** and **Period**.
+4. Publish the page.
+
+## Highlight a plan
+
+Turn on **Highlight this plan** for the plan you want to stand out, and fill in **Badge text**.
+Highlight one plan at a time.
+
+A badge on a plan that is not highlighted shows as a small neutral label.
+
+## When a field is empty
+
+- An empty **Headline** shows no heading.
+- Without a **Period**, only the price shows.
+- Without a **Badge text**, a highlighted plan shows no badge.
+- A plan needs its **Plan name**, **Price**, **Button text** and **Button link** before the page
+  can be saved.
+
+## Good to know
+
+- A block holds 1 to 3 plans. Three is the most the design can show well.
+- The order of the plans is the order of the rows.
+- The layout, the tick marks and the colours are fixed. Email developer@example.com to change
+  them.

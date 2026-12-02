@@ -1,0 +1,58 @@
+---
+title: Areas for the site's developers
+description: The admin screens that can break the website, and who should use them.
+sidebar:
+  order: 1
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Some parts of the admin change how the website itself works. A mistake there can take the website
+down or lose content, and the admin has no undo for it. Leave these to the site's developers.
+
+**In the admin:** **Content Types**, **Byline Schema**, **Import**, **Plugins**, and the lower
+sections of **Settings**
+
+<Screen name="help/settings" alt="The lower part of Settings, from Security Settings to Transfer and Personal, beside the whole sidebar with Content Types, Byline Schema, Plugins and Import" />
+
+## What each one is for
+
+| Area | What it is for | Who should use it |
+| --- | --- | --- |
+| **Content Types** | The fields a page has, and which block types exist | Developers |
+| **Byline Schema** | Extra fields for authors. This website shows no authors | Developers |
+| **Import** | Bringing content in from WordPress | Developers, once |
+| **Plugins** | Add-ons that change what the admin or the website does. None are installed | Developers |
+| **Settings › API Tokens** | Keys for programs that change content from outside | Developers |
+| **Settings › Transfer** | Moving the whole site to another installation | Developers |
+| **Settings › Email** | Connecting the service that sends invitations and sign-in links | Developers |
+| **Settings › Media usage tracking** | Records which pages use which files, for the **Used in** list | Developers, once |
+
+Changing **Content Types** removes stored content when a field is deleted. **Transfer** can
+replace everything. Treat both as irreversible.
+
+## Backups
+
+**Settings › Backups** has **Back up now**, **Download Backup** and **Daily automatic backups**.
+They make a file that lists the content, menus and settings. It is useful for looking at the
+content or for moving it, but EmDash cannot restore the website from it.
+
+:::caution
+A downloaded backup is not a safety net. Restoring the website after a failure needs a proper
+server backup, which the developers or the hosting company look after. Ask them how often one is
+made.
+:::
+
+For a change that went wrong on one page, use **Revisions** instead: every saved version of a
+page is kept. See [Going back to an earlier version](/start/revisions/).
+
+## Hiding these screens
+
+You can take these entries out of your own sidebar under **Settings › Sidebars**, so nobody opens
+them by accident. Hiding does not remove them, and it does not change who may use them. See
+[Hiding what you don't use](/start/sidebars/).
+
+## Who to ask
+
+Email developer@example.com for anything in these areas, or when the admin cannot do what you
+need.

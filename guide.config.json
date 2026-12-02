@@ -1,0 +1,20 @@
+{
+  "$schema": "./kit/schema/guide.config.schema.json",
+  "title": "Halden: Website Guide",
+  "description": "How the Halden team updates the website in the EmDash admin, page by page.",
+  "language": "en",
+  "site": {
+    "repo": "../site",
+    "url": "",
+    "ref": "HEAD",
+    "port": 4392
+  },
+  "contact": "developer@example.com",
+  "documented": {
+    "emdash": "1.6.0",
+    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+  },
+  "privacy": {
+    "allow": []
+  }
+}

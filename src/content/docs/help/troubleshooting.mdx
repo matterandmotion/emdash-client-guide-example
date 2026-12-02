@@ -1,0 +1,94 @@
+---
+title: When something doesn't look right
+description: The usual problems, their likely causes, and what to do about each.
+sidebar:
+  order: 3
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Start with the symptom. The likely causes are listed, most likely first.
+
+## My change doesn't show on the website
+
+1. **It is not published.** Saving keeps a draft. Open the page and look at the **Publish**
+   panel: if it shows **Draft changes**, select **Publish changes**. See
+   [Publishing](/start/saving-and-publishing/#publishing).
+2. **It is scheduled.** A page with **Scheduled** beside it goes live at its time. Open it and
+   look under **Publish**, or check the **Calendar**. See [Publishing later](/start/scheduling/).
+3. **You are looking at an older copy of the page.** Reload the page in your browser.
+4. **The change is on a different page.** Check the address in the breadcrumb at the top of the
+   editor. The home page is the entry **Home**.
+5. **You changed a menu link.** Menus save at once. If the link is missing, the page it points to
+   may be unpublished. See [Menus](/site/menus/).
+6. **You changed a block's Section ID.** A menu link to the old one now stops at the top of the
+   page. Update the link.
+
+## A picture looks wrong
+
+- **It is cut off.** Each block crops its photo to a fixed shape. Pick a photo whose subject is in
+  the middle, or set a **Focal point** on the file. See [The media
+  library](/media/library/#edit-image).
+- **It is blurry.** The file is too small. Use one at least as large as the sizes in [Preparing
+  images](/media/preparing-images/).
+- **It does not show at all.** The image field may be empty, or the file was deleted from the
+  media library. Open the block and choose the picture again.
+- **It shows the old picture.** Your browser kept a copy. Reload the page, or open it in a private
+  window.
+- **The words on it are hard to read.** Do not put text on a picture for the Call to action. The
+  website darkens the photo and puts the block's text over it.
+
+## Page not found after changing an address
+
+<Screen name="help/not-found" alt="The website's page-not-found page" />
+
+- **The new address is not published yet.** A changed address goes live when you publish the
+  page.
+- **An old link still uses the previous address.** The website sends visitors from the old
+  address to the new one once the change is published. If it does not, add a redirect under
+  **Redirects**. See [Redirects](/site/redirects/).
+- **A menu link was typed by hand.** Open **Menus** and correct the link.
+- **The page is unpublished or in the trash.** Open **Content › Pages** and look on the **All**
+  and **Trash** tabs.
+
+## What the status labels mean
+
+| Label | What it means | What to do |
+| --- | --- | --- |
+| **Published** | Visitors see this version | Nothing |
+| **Pending changes** | The page is live and has a saved draft | Publish the changes, or discard them |
+| **Scheduled** | The page goes live at a set time | Wait, or change the schedule |
+| **Draft** | The page has never been published | Publish it when it is ready |
+| **Overdue** (on the Calendar) | A scheduled page missed its time | Publish it now from the calendar, and tell the developer |
+| **Trash** | The page was moved to the trash | Restore it, or leave it there |
+
+## I can't edit a page
+
+- **A colleague has it open.** The editor offers **Open read-only** or **Take over**. See [Two
+  people on the same page](/start/edit-locks/).
+- **Your role does not allow it.** An Author or Contributor can edit only their own pages. Ask an
+  editor. See [People and their roles](/people/users/).
+- **The page is in the trash.** Restore it first.
+- **A message says the page changed after you opened it.** Someone saved a newer version. Reload
+  the page, then make your change again.
+- **A message says Autosave failed.** Your connection dropped or the website could not be
+  reached. Stay on the page, check your connection, and select **Save**. Copy your text elsewhere
+  before you close the tab.
+
+## I cannot sign in
+
+See [Signing in](/start/signing-in/#when-a-passkey-is-lost). A passkey belongs to one website
+address, so one made for another address does not work here.
+
+## Something changed in the design
+
+The layout, colours and type are not in the admin. See [What's fixed in the design](/help/whats-fixed/).
+
+## Who to ask
+
+For a problem this page does not answer, email developer@example.com. Tell them:
+
+1. The page's address.
+2. What you did, step by step.
+3. What you expected, and what happened.
+4. A screenshot of the admin and of the website.

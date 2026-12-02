@@ -1,0 +1,73 @@
+---
+title: Finding your way around the admin
+description: The dashboard, the sidebar and the breadcrumb that show where you are.
+sidebar:
+  order: 2
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The admin's address is `/_emdash/admin` on the website's address. After you sign in, the
+**Dashboard** opens.
+
+<Screen name="start/admin-dashboard" alt="The Dashboard, with the whole sidebar and the Drafts, Scheduled, Media files and User cards" />
+
+## The dashboard
+
+The dashboard gives you a quick count and a way back into recent work:
+
+- **Drafts** — entries with changes that are not live yet.
+- **Scheduled** — entries waiting to go live. Select the number to open the **Calendar**.
+- **Media files** — how many files are in the media library.
+- **User** — how many people can sign in to the admin.
+- **Content** — each collection and how many published entries it holds. This site has one,
+  **Pages**.
+- **Recent Activity** — the entries that changed most recently. Select one to open it.
+
+At the top right, **View Site** opens the website in a new tab. Use it to check what visitors
+see. **Upload Media** opens the media library's upload dialog, and **+ Page** starts a new page.
+
+## The sidebar
+
+The sidebar is in groups:
+
+- **Content** — **Pages** and **Media**.
+- **Manage** — **Comments**, **Menus**, **Redirects**, **Widgets**, **Sections**, **Categories**,
+  **Tags** and **Bylines**.
+- **Admin** — **Content Types**, **Byline Schema**, **Users**, **Plugins** and **Import**.
+- **Settings** — the site and account settings, at the bottom.
+
+The website uses **Pages**, **Media**, **Menus**, **Redirects** and **Settings**. Some other
+entries stay in the sidebar from the CMS but have nothing to manage on this site: **Comments**,
+**Widgets**, **Sections**, **Categories**, **Tags** and **Bylines**. **Content Types**, **Byline
+Schema**, **Plugins**, **Import** and the developer settings are for the people who look after the
+site's code. Leave them alone; see [Areas for the site's developers](/help/developer-areas/).
+
+You can hide entries you never use from your own sidebar under **Settings › Sidebars**. It
+changes only your admin. See [Hiding what you don't use](/start/sidebars/).
+
+## Where you are
+
+The line above the page is a breadcrumb. On a page entry it reads **Pages › Home**, and on a
+settings page **Settings › Security**. Select the first part to go back to the list or the
+settings index. The same line holds **Live View**, **Preview** and the page's publishing action.
+
+<Screen name="start/pages-list" alt="The Pages list with the All and Trash tabs, filters and the Add New button" />
+
+## The Pages list
+
+**Content › Pages** lists every page. The tabs are **All** and **Trash**. Above the list are a
+search box and filters for status, bylines and date. Each row has a **…** menu with **Edit**,
+**Move to trash**, **View published** and **Duplicate**.
+
+Select **Add New** to create a page, or select a title to edit it. The list is described in
+[Lists of entries](/start/content-lists/).
+
+## The editor
+
+Opening a page shows its fields on the left and its settings panels on the right. The bar at the
+top holds the view and publishing controls. The panels you see on this site are **Publish**,
+**URL & language**, **Ownership**, **Bylines**, **SEO** and **Revisions**. **Translations** and
+**Taxonomies** do not appear because the site has one language and no taxonomies.
+
+Read [The entry editor](/start/editor/) next.

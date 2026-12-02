@@ -1,0 +1,68 @@
+---
+title: Your pages
+description: "The Pages collection: what a page is made of, how to add one, and how its address works."
+sidebar:
+  order: 1
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+Everything on this website is a **page**. The site has three: **Home**, **Pricing** and
+**Contact**. Each one is an entry in the **Pages** collection.
+
+**In the admin:** **Content › Pages**
+
+| Page | Address | Blocks on it |
+| --- | --- | --- |
+| [Home](/pages/home/) | `/` | Hero, Logo wall, Features, Text and image (twice), Stats, Testimonials, FAQ, Call to action |
+| [Pricing](/pages/pricing/) | `/pricing` | Hero, Pricing, FAQ, Call to action |
+| [Contact](/pages/contact/) | `/contact` | Hero, Contact options |
+
+## What a page is made of
+
+<Fields
+  collection="pages"
+  notes={{
+    title: 'Shows as the heading when the page has no Hero block, in the browser tab, and as the name in the Pages list. Home shows the site name instead of its title.',
+    content: "The page's sections, top to bottom. Blocks: Hero, Features, Testimonials, Pricing, FAQ, Logo wall, Text and image, Stats, Call to action, Contact options, Text.",
+  }}
+/>
+
+## Add a page
+
+1. In **Content › Pages**, select **Add New**.
+2. Type a **Title**. The editor suggests the page's address from it.
+3. Select **Save draft**. The page is created with its own address.
+4. Add blocks to **Content**. See [Building a page from blocks](/start/blocks/).
+5. Select **Preview** to check it, then **Publish now**.
+
+A new page is not on any menu by itself. Add a link to it under **Menus**. See [Menus](/site/menus/).
+
+## Addresses
+
+A page's address is `/` followed by its **Slug**. The slug comes from the title: a page called
+"Pricing" gets `pricing`.
+
+When you publish a changed slug, the website sends visitors from the old address to the new one.
+Links in emails and documents that use the old address still work through that redirect, but the
+address in the browser changes. See [Redirects](/site/redirects/).
+
+## Pages without a Hero
+
+The **Hero** block holds a page's main heading. When a page has no Hero, its **Title** shows at
+the top as the heading instead. That suits a plain text page, such as About or a privacy notice.
+
+<Screen name="pages/about" alt="The About page: its title as the heading, then a Text block" />
+
+A page with no blocks at all shows only its heading. Signed-in editors also see a link to edit
+it; visitors do not.
+
+## Good to know
+
+- **Home** is special: its entry must keep the slug `home`, and it must stay published.
+- A page holds at most 20 blocks.
+- A page that is unpublished, or in the trash, is not on the website. Its address shows the
+  page-not-found page.
+- The screenshots in this guide also show two sample pages, **About** and **Privacy notice**.
+  They are there to show the Text block and a scheduled page.

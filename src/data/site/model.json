@@ -1,0 +1,782 @@
+{
+  "collections": {
+    "pages": {
+      "label": "Pages",
+      "labelSingular": "Page",
+      "supports": [
+        "drafts",
+        "revisions",
+        "preview",
+        "seo"
+      ],
+      "urlPattern": "/{slug}",
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "kind": "string",
+          "required": true,
+          "translatable": true
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "kind": "blocks",
+          "required": false,
+          "translatable": true,
+          "minItems": 0,
+          "maxItems": 20,
+          "blockTypes": [
+            "marketing_hero",
+            "marketing_features",
+            "marketing_testimonials",
+            "marketing_pricing",
+            "marketing_faq",
+            "marketing_logos",
+            "marketing_split",
+            "marketing_stats",
+            "marketing_cta",
+            "marketing_contact",
+            "marketing_text"
+          ]
+        }
+      ]
+    }
+  },
+  "blockTypes": {
+    "marketing_contact": {
+      "label": "Contact options",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "eyebrow",
+          "label": "Label above headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "subheadline",
+          "label": "Subheadline",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "options",
+          "label": "Contact options",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 6,
+          "fields": [
+            {
+              "slug": "icon",
+              "label": "Icon",
+              "kind": "select",
+              "required": true,
+              "options": [
+                {
+                  "value": "email",
+                  "label": "email"
+                },
+                {
+                  "value": "support",
+                  "label": "support"
+                },
+                {
+                  "value": "sales",
+                  "label": "sales"
+                },
+                {
+                  "value": "phone",
+                  "label": "phone"
+                },
+                {
+                  "value": "chat",
+                  "label": "chat"
+                },
+                {
+                  "value": "location",
+                  "label": "location"
+                }
+              ]
+            },
+            {
+              "slug": "title",
+              "label": "Title",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "description",
+              "label": "Description (leave a blank line between paragraphs)",
+              "kind": "text",
+              "required": false
+            },
+            {
+              "slug": "link_label",
+              "label": "Link text",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "link_url",
+              "label": "Link (starts with /, https://, mailto:, tel: or #)",
+              "kind": "url",
+              "required": true
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_cta": {
+      "label": "Call to action",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": true
+        },
+        {
+          "slug": "body",
+          "label": "Body (leave a blank line between paragraphs)",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "primary_cta_label",
+          "label": "Primary button text",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "primary_cta_url",
+          "label": "Primary button link (starts with /, https://, mailto:, tel: or #)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "secondary_cta_label",
+          "label": "Secondary button text",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "secondary_cta_url",
+          "label": "Secondary button link (starts with /, https://, mailto:, tel: or #)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "image",
+          "label": "Background image",
+          "kind": "image",
+          "required": false
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_faq": {
+      "label": "FAQ",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "subheadline",
+          "label": "Subheadline",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "items",
+          "label": "Questions",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 12,
+          "fields": [
+            {
+              "slug": "question",
+              "label": "Question",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "answer",
+              "label": "Answer (leave a blank line between paragraphs)",
+              "kind": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_features": {
+      "label": "Features",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": true
+        },
+        {
+          "slug": "subheadline",
+          "label": "Second sentence (shown muted after the headline)",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "eyebrow",
+          "label": "Label above headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "features",
+          "label": "Features",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 12,
+          "fields": [
+            {
+              "slug": "icon",
+              "label": "Icon",
+              "kind": "select",
+              "required": true,
+              "options": [
+                {
+                  "value": "zap",
+                  "label": "zap"
+                },
+                {
+                  "value": "shield",
+                  "label": "shield"
+                },
+                {
+                  "value": "users",
+                  "label": "users"
+                },
+                {
+                  "value": "chart",
+                  "label": "chart"
+                },
+                {
+                  "value": "code",
+                  "label": "code"
+                },
+                {
+                  "value": "globe",
+                  "label": "globe"
+                },
+                {
+                  "value": "heart",
+                  "label": "heart"
+                },
+                {
+                  "value": "star",
+                  "label": "star"
+                },
+                {
+                  "value": "check",
+                  "label": "check"
+                },
+                {
+                  "value": "lock",
+                  "label": "lock"
+                },
+                {
+                  "value": "clock",
+                  "label": "clock"
+                },
+                {
+                  "value": "cloud",
+                  "label": "cloud"
+                },
+                {
+                  "value": "building",
+                  "label": "building"
+                },
+                {
+                  "value": "leaf",
+                  "label": "leaf"
+                },
+                {
+                  "value": "gauge",
+                  "label": "gauge"
+                },
+                {
+                  "value": "thermometer",
+                  "label": "thermometer"
+                },
+                {
+                  "value": "plug",
+                  "label": "plug"
+                },
+                {
+                  "value": "bell",
+                  "label": "bell"
+                },
+                {
+                  "value": "file",
+                  "label": "file"
+                },
+                {
+                  "value": "sun",
+                  "label": "sun"
+                },
+                {
+                  "value": "trend",
+                  "label": "trend"
+                }
+              ]
+            },
+            {
+              "slug": "title",
+              "label": "Title",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "description",
+              "label": "Description (leave a blank line between paragraphs)",
+              "kind": "text",
+              "required": true
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_hero": {
+      "label": "Hero",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": true
+        },
+        {
+          "slug": "subheadline",
+          "label": "Subheadline",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "primary_cta_label",
+          "label": "Primary button text",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "primary_cta_url",
+          "label": "Primary button link (starts with /, https://, mailto:, tel: or #)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "secondary_cta_label",
+          "label": "Secondary button text",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "secondary_cta_url",
+          "label": "Secondary button link (starts with /, https://, mailto:, tel: or #)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "image",
+          "label": "Image",
+          "kind": "image",
+          "required": false
+        },
+        {
+          "slug": "image_caption",
+          "label": "Image caption (shown on the photo)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "eyebrow",
+          "label": "Announcement (shown above the headline)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "eyebrow_url",
+          "label": "Announcement link (starts with /, https://, mailto:, tel: or #)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "centered",
+          "label": "Center the layout",
+          "kind": "boolean",
+          "required": false
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_logos": {
+      "label": "Logo wall",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Section label (small text above the logos)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "logos",
+          "label": "Logos",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 24,
+          "fields": [
+            {
+              "slug": "name",
+              "label": "Company name",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "logo",
+              "label": "Logo",
+              "kind": "image",
+              "required": false
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_pricing": {
+      "label": "Pricing",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "plans",
+          "label": "Plans",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 3,
+          "fields": [
+            {
+              "slug": "name",
+              "label": "Plan name",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "price",
+              "label": "Price",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "period",
+              "label": "Period",
+              "kind": "string",
+              "required": false
+            },
+            {
+              "slug": "description",
+              "label": "Description (leave a blank line between paragraphs)",
+              "kind": "text",
+              "required": false
+            },
+            {
+              "slug": "features",
+              "label": "Features (one per line)",
+              "kind": "text",
+              "required": false
+            },
+            {
+              "slug": "cta_label",
+              "label": "Button text",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "cta_url",
+              "label": "Button link (starts with /, https://, mailto:, tel: or #)",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "highlighted",
+              "label": "Highlight this plan",
+              "kind": "boolean",
+              "required": false
+            },
+            {
+              "slug": "badge",
+              "label": "Badge text, for example Most popular",
+              "kind": "string",
+              "required": false
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_split": {
+      "label": "Text and image",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": true
+        },
+        {
+          "slug": "eyebrow",
+          "label": "Label above headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "body",
+          "label": "Body (leave a blank line between paragraphs)",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "points",
+          "label": "Checklist (one item per line)",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "cta_label",
+          "label": "Link text",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "cta_url",
+          "label": "Link (starts with /, https://, mailto:, tel: or #)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "image",
+          "label": "Image",
+          "kind": "image",
+          "required": false
+        },
+        {
+          "slug": "image_caption",
+          "label": "Image caption (shown on the photo)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "image_first",
+          "label": "Show the image first",
+          "kind": "boolean",
+          "required": false
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_stats": {
+      "label": "Stats",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "subheadline",
+          "label": "Second sentence (shown muted after the headline)",
+          "kind": "text",
+          "required": false
+        },
+        {
+          "slug": "stats",
+          "label": "Stats",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 6,
+          "fields": [
+            {
+              "slug": "value",
+              "label": "Value",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "label",
+              "label": "Label",
+              "kind": "string",
+              "required": true
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_testimonials": {
+      "label": "Testimonials",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Section label (small text above the quotes)",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "testimonials",
+          "label": "Testimonials",
+          "kind": "repeater",
+          "required": true,
+          "minItems": 1,
+          "maxItems": 12,
+          "fields": [
+            {
+              "slug": "quote",
+              "label": "Quote (leave a blank line between paragraphs)",
+              "kind": "text",
+              "required": true
+            },
+            {
+              "slug": "author",
+              "label": "Author name",
+              "kind": "string",
+              "required": true
+            },
+            {
+              "slug": "role",
+              "label": "Role or title",
+              "kind": "string",
+              "required": false
+            },
+            {
+              "slug": "company",
+              "label": "Company",
+              "kind": "string",
+              "required": false
+            },
+            {
+              "slug": "avatar",
+              "label": "Avatar (initials show when empty)",
+              "kind": "image",
+              "required": false
+            }
+          ]
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    },
+    "marketing_text": {
+      "label": "Text",
+      "category": "Marketing",
+      "fields": [
+        {
+          "slug": "headline",
+          "label": "Headline",
+          "kind": "string",
+          "required": false
+        },
+        {
+          "slug": "body",
+          "label": "Body",
+          "kind": "portableText",
+          "required": true
+        },
+        {
+          "slug": "anchor_id",
+          "label": "Section ID (lowercase, for links like /#pricing)",
+          "kind": "string",
+          "required": false
+        }
+      ]
+    }
+  }
+}

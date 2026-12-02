@@ -1,0 +1,45 @@
+---
+title: Hiding what you don't use
+description: Choose the entries and editor panels your own admin shows, and their order.
+sidebar:
+  order: 3
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The site's admin includes more entries than the website uses. You can hide the ones you never
+open; this changes only your own admin, not a colleague's.
+
+**In the admin:** **Settings › Sidebars**
+
+<Screen name="start/sidebars" alt="Settings Sidebars with the Navigation and Editor sidebar tabs" />
+
+## The two tabs
+
+**Navigation** lists the sidebar entries by group. **Editor sidebar** lists the panels in the
+entry editor.
+
+- Turn an entry's switch off to hide it.
+- Drag an entry by its handle to move it within its group or folder.
+- With the keyboard, focus the handle and press Alt+Up or Alt+Down.
+- **Reset** restores the current tab's default order and shows every entry again.
+
+**Dashboard** always stays first. In the editor, **Publish** can be moved but not hidden; the
+collection skips any panel it does not use.
+
+## What to hide on this site
+
+You can hide **Comments**, **Widgets**, **Sections**, **Categories**, **Tags** and **Bylines**:
+the website has no comments, widget areas, reusable sections, taxonomies or bylines. Hiding them
+only removes their links; the pages still open if you know their address.
+
+Do not hide **Pages**, **Media**, **Menus**, **Redirects** or **Settings** if you might need them.
+Leave **Content Types**, **Byline Schema** and **Plugins** visible for the site's developers, or
+hide them so nobody opens them by accident. See [Areas for the site's
+developers](/help/developer-areas/).
+
+The layout is saved to your account, so it follows you to any browser you sign in from. It does
+not change anyone else's admin, and hiding an entry is not a permission: the page is still there
+for anyone whose role allows it.
+
+You can also open **Settings › Sidebars** from the pencil at the bottom of the navigation.

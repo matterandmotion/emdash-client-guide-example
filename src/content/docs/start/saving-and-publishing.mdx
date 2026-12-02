@@ -1,0 +1,87 @@
+---
+title: Saving and publishing
+description: Drafts, publishing, previewing, and taking a page off the website.
+sidebar:
+  order: 10
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The editor keeps two versions of a page: the **live version** that visitors see, and your
+**draft changes**, which they do not. Saving and publishing are two separate steps.
+
+**In the admin:** a page's editor, then the **Publish** panel
+
+## Drafts
+
+Your changes save by themselves as a draft, two seconds after you stop typing. The **Save**
+button appears in the bar while there are unsaved changes, shows **Saving…**, and disappears when
+the save is done.
+
+- On a new page, the first save is **Save draft**. It creates the page and gives it its address.
+- On a published page, saving changes only the draft. Visitors keep seeing the live version.
+- If a save fails, a message appears under the bar and the editor keeps your text. Stay on the
+  page and try again with **Save**.
+- If you leave a page with unsaved changes, the editor asks you first.
+
+<Screen name="start/editor-publish" alt="The Publish panel of a published page: the live version, the draft changes, and Discard changes" width={420} />
+
+The **Publish** panel shows both versions. **Live version** is what visitors see.
+**Draft changes** is what you are working on.
+
+**Discard changes** throws the draft away and returns the page to the live version. Use it when
+you want to start again.
+
+### Look before you publish
+
+- **Preview draft** opens the page with your changes, for you only.
+- **Live View** opens the page as visitors see it right now.
+
+Compare the two when you are unsure what has changed.
+
+The website's own toolbar can show your saved changes in place on the real page too. See [The
+toolbar on the website](/start/site-toolbar/).
+
+## Publishing
+
+1. Select **Publish changes** in the bar. On a page that has never been published, the button is
+  **Publish now**.
+2. A message asks you to confirm. Read it: on a page that other people have edited, it names them.
+3. Confirm. The draft becomes the live version, and visitors see the change.
+
+After that the **Publish** panel shows only **Live version**.
+
+**Publication date** is the date the page first went live. Later publishes keep it. The pencil
+beside it lets you change the date.
+
+In the **Pages** list, a published page with unpublished changes shows **Pending changes** next
+to **Published**.
+
+A scheduled page is published later, at the time you choose. See [Publishing
+later](/start/scheduling/).
+
+## Taking a page off the site
+
+### Unpublish
+
+**Unpublish Page**, in the editor's bar, takes the page off the website and asks you to confirm.
+The page stays in the admin as a draft, with all its content, and its address shows the website's
+page-not-found page to visitors. Publish it again to bring it back.
+
+### Move to the trash
+
+On the **Pages** list, open a row's **⋯** menu and select **Move to trash**. The page leaves the
+list and the website. Open the **Trash** tab to find it again.
+
+- **Restore** brings a page back as a draft. Publish it to make it live again.
+- **Delete permanently** is for administrators only. It removes the page and all its versions,
+  and it cannot be undone.
+
+:::caution[Never take the Home page off the site]
+The home page is the entry **Home**. If it is unpublished, moved to the trash or deleted, the
+website's front page shows only the site name and tagline. Keep **Home** published, and keep its
+address (`home`).
+:::
+
+Never permanently delete a page to "tidy up". Keep old pages in the trash, or unpublish them,
+until you are sure nothing links to them.

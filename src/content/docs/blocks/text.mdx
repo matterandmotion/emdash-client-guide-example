@@ -1,0 +1,55 @@
+---
+title: Text
+description: Long-form text with headings, lists and links, in a readable column.
+sidebar:
+  order: 11
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Text block holds longer writing: several paragraphs with headings, lists, links and images.
+Use it for pages such as About or a privacy notice.
+
+**In the admin:** a page's **Content**, block **Text**
+
+<Screen name="blocks/text" alt="A Text block on the About page: a headline, paragraphs, a smaller heading, a bulleted list, a link and a quote" />
+
+## What to put in it
+
+- **Headline** is the heading above the text. Leave it empty to start with the text.
+- **Body** is the writing itself. It is a rich text field: see [Writing in a rich text
+  field](/start/rich-text/).
+- **Section ID (lowercase, for links like /#pricing)** gives the section a name that a menu link
+  can jump to.
+
+<Fields block="marketing_text" />
+
+<Screen name="pages/admin-about" alt="The About entry in the editor, with its Text block" />
+
+## Add a Text block to a page
+
+1. Select **Add block** at the end of the page's blocks.
+2. Type "Text" in the search box and select **Text**.
+3. Fill in **Headline** and **Body**.
+4. Publish the page.
+
+<Screen name="start/add-block-text" alt="The block menu after typing Text in its search box, leaving Text and image and Text" />
+
+## How the website shows it
+
+- The text sits in a single column of a comfortable reading width, which keeps long text easy to
+  read.
+- Headings, lists, links and quotes show in the site's own styles.
+- An image in the text is no wider than the column, with rounded corners.
+
+## When a field is empty
+
+- Without a **Headline**, the text starts the section.
+- **Body** is required: a Text block cannot be saved while it is empty.
+
+## Good to know
+
+- A page without a Hero shows its **Title** as the main heading above the blocks. The About page
+  works this way.
+- The column width and the type styles are fixed. Email developer@example.com to change them.

@@ -1,0 +1,87 @@
+---
+title: Site settings
+description: The site name, tagline, logo and search settings, and which settings this website ignores.
+sidebar:
+  order: 4
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+**Settings** holds everything that applies to the whole website rather than one page.
+
+**In the admin:** **Settings**
+
+<Screen name="start/settings" alt="The Settings page with its sections: Site, Media, Security Settings and API Tokens" />
+
+Only an **Administrator** can open **General**, **Social Links** and **SEO**. If you are an editor
+and see "Access denied", ask your administrator.
+
+## General
+
+<Screen name="site/general-settings" alt="General Settings: the site status, the site title and tagline, the site URL, and the logo and favicon" />
+
+### Site Status
+
+**Live** means search engines may list the site. **Switch back to staging** asks them not to,
+which is useful during a relaunch. The admin shows a **Staging** badge while it is off.
+
+:::caution
+Staging does not make the website private. Anyone with the address can still open it.
+:::
+
+### Site Identity
+
+- **Site Title** is the site's name. It shows as the wordmark in the header and in the footer, as
+  the large pale wordmark at the bottom of every page, and in the browser tab after the page
+  name. An empty title shows "My Site", so always keep it filled in.
+- **Tagline** is a one-line description. It shows in the footer, and it is the description search
+  engines use for a page that has neither an SEO description nor a Hero subheadline.
+- **Site URL** is the website's public address. It is used for links in emails and for the
+  sitemap. **Change domain** is a job for the developer.
+- **Logo** replaces the wordmark in the header and footer with a picture. With no logo, the
+  **Site Title** shows instead.
+- **Favicon** is the small icon in the browser tab.
+
+### Reading
+
+**Posts Per Page** and **Date Format** do nothing on this website, which has no posts. Leave
+**Timezone** as it is: the **Calendar** places entries in that time zone.
+
+Select **Save** after a change. The header and footer show the new site name and tagline at once.
+
+## Social Links
+
+<Screen name="site/social-settings" alt="The Social Links settings with fields for Twitter, GitHub, Facebook, Instagram and LinkedIn" />
+
+These fields hold your profile names for social media. This website does **not** show them
+anywhere, so filling them in has no visible effect.
+
+## SEO
+
+<Screen name="site/seo-settings" alt="SEO Settings: the title separator, the default social image and the search engine verification fields" />
+
+- **Title Separator** is the character between the page name and the site name in the browser
+  tab, such as "Pricing — Halden". It is an em dash by default.
+- **Default Social Image** is the picture shown when a page without its own image is shared. Use
+  a wide picture of 1200 × 630.
+- **Google Verification** and **Bing Verification** prove to those search engines that you own
+  the site. Fill them in when you set up Google Search Console or Bing Webmaster Tools.
+- `robots.txt` replaces the website's default file for search engines. Leave it empty unless you
+  know what to put in it.
+- **Disallow AI training** asks AI crawlers not to use the website for training.
+
+## Email
+
+**Email** shows whether the website can send email, and offers **Send Test**. The website needs
+email to send invitations and sign-in links. Setting it up is the developer's job. If **Send
+Test** fails, email developer@example.com.
+
+## Other sections
+
+**Security**, **Sidebars**, **Self-Signup Domains**, **API Tokens**, **Backups**, **Transfer** and
+**Media usage tracking** have their own articles or belong to the developer:
+
+- [Signing in](/start/signing-in/) for **Security**
+- [Hiding what you don't use](/start/sidebars/) for **Sidebars**
+- [Letting colleagues sign up themselves](/people/self-signup/) for **Self-Signup Domains**
+- [Areas for the site's developers](/help/developer-areas/) for the rest

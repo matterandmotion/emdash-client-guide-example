@@ -1,0 +1,46 @@
+---
+title: Letting colleagues sign up themselves
+description: What Self-Signup Domains does, and why this website keeps it off.
+sidebar:
+  order: 2
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+By default, nobody can create an account on this website. Every person is invited by an
+administrator.
+
+**In the admin:** **Settings › Self-Signup Domains** (administrators only)
+
+<Screen name="people/self-signup" alt="The Self-Signup Domains page with no domains configured" />
+
+## What it would do
+
+**Self-Signup Domains** lets anyone with an email address at a listed domain create an account
+without an invitation. They would get the role chosen for that domain.
+
+For example, listing a company domain would let everyone with a company email address sign in to
+the admin.
+
+## Why this website keeps it off
+
+The people who edit the website are a small, known team. Inviting each person means an
+administrator always knows who has access, and chooses the right role for them.
+
+Keep the list empty unless the team decides otherwise.
+
+## If you turn it on
+
+1. Select **Add Domain** and enter the domain, such as the part after the @ in a company email
+   address.
+2. Choose the role new people get. **Editor** suits the marketing team.
+3. Save.
+
+Anyone at that domain can then sign in. Remove the domain when you want to stop new sign-ups.
+People who already have an account keep it until an administrator disables it. See [People and
+their roles](/people/users/).
+
+:::caution
+Never list a domain that provides public email addresses, such as a free email service. Anyone
+could then sign in to the admin.
+:::

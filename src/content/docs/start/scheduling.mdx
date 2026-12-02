@@ -1,0 +1,69 @@
+---
+title: Publishing later
+description: Schedule a page or a change to go live at a chosen time, and see what is scheduled.
+sidebar:
+  order: 12
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+You do not have to publish a change the moment it is ready. **Schedule** publishes it for you at
+a time you choose.
+
+**In the admin:** a page's editor, then the **Publish** panel; and **Calendar**
+
+## Schedule a change
+
+1. Make your changes and let them save as a draft.
+2. In the **Publish** panel, select **Schedule**. It appears when the page has unpublished changes.
+3. Choose a date and a time. The box starts on the next whole hour.
+4. Check the time zone named under the time: the schedule uses that zone.
+5. Select **Schedule changes**.
+
+<Screen name="start/schedule-dialog" alt="The Schedule changes box with a calendar, a time and a time zone" />
+
+Until that time, visitors keep seeing the live version. A page that has never been published
+shows nothing on the website until its time comes.
+
+On the minute, the scheduled version goes live. You do not need to be signed in.
+
+## Change or remove a schedule
+
+Open the page while it is scheduled. The **Publish** panel says when it will go live, with two
+buttons:
+
+- **Change schedule** opens the same box, to pick a new time.
+- **Remove schedule** cancels it. The page stays a draft, or a published page keeps its pending
+  changes, and nothing goes live until you publish it.
+
+<Screen name="start/editor-scheduled" alt="The Publish panel of a scheduled page, with Change schedule and Remove schedule" width={420} />
+
+## See what is scheduled
+
+**Calendar** in the sidebar shows what was published and what is scheduled.
+
+- **Month** shows the month's weeks. Each entry is one line. Select **+N more** on a busy day to
+  see everything.
+- **Agenda** lists the month day by day.
+- **Filter** narrows both views by collection and state.
+- **Today** returns to today. The arrows either side move a month at a time.
+
+<Screen name="start/calendar" alt="The Calendar in Month view, with published pages and a page scheduled for later in the month" />
+
+Published pages appear on the day they were published. A scheduled page appears on the day it
+will go live. A scheduled change to a page that is already live is marked **Update**.
+
+Select an entry to see its details in a side panel. From there you can open the page, preview
+the scheduled changes, publish an overdue entry now, or remove its schedule.
+
+The calendar places entries in the website's time zone, named beside the month. If your browser
+uses a different zone, **Your time** beside it names yours, and an entry shows its time in your
+zone as well when you point at it or open it.
+
+On the **Dashboard**, the **Scheduled** count opens the calendar.
+
+:::tip
+A schedule more than a few minutes late is marked **Overdue**. That usually means the website
+could not run its scheduled tasks. Email developer@example.com, and publish the page yourself if
+it cannot wait.
+:::

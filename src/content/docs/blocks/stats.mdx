@@ -1,0 +1,46 @@
+---
+title: Stats
+description: A few large numbers with short labels, on a dark panel.
+sidebar:
+  order: 8
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Stats block shows a handful of large numbers on a dark panel, each with a short label.
+
+**In the admin:** a page's **Content**, block **Stats**
+
+<Screen name="blocks/stats" alt="The Stats section on the home page: a headline with a muted second sentence and four large numbers on a dark panel" />
+
+## What to put in it
+
+- **Headline** is the first sentence, in light type.
+- **Second sentence (shown muted after the headline)** follows it in a dimmer colour. Leave it
+  empty for a single sentence.
+- Each row of **Stats** is one number: **Value** is the figure, such as "23%", and **Label** is
+  the short text under it that says what it measures.
+
+<Fields block="marketing_stats" />
+
+<Fields block="marketing_stats" rows="stats" />
+
+## Change a number
+
+1. Open the **Stats** block, then the **Stats** list.
+2. Select a row to open it.
+3. Change **Value** and **Label**.
+4. Publish the page.
+
+## Good to know
+
+- A block holds 1 to 6 stats.
+- Keep each **Value** to a short figure. Put the explanation in the **Label**, not the value.
+- The dark panel, the type sizes and the colours are fixed. Email developer@example.com to
+  change them.
+
+## When a field is empty
+
+- Without a **Second sentence**, only the headline shows.
+- A row needs both its **Value** and its **Label** before the page can be saved.

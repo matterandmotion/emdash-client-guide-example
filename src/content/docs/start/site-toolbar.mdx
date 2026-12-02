@@ -1,0 +1,61 @@
+---
+title: The toolbar on the website
+description: The EmDash bar at the bottom of the website when you are signed in, and its Edit mode.
+sidebar:
+  order: 11
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+When you are signed in to the admin and open the website in the same browser, a small dark bar
+sits at the bottom of every page. It is EmDash's toolbar. Visitors do not see it.
+
+<Screen name="start/site-toolbar" alt="The home page as a signed-in editor sees it, with a small EmDash bar at the bottom" />
+
+## The bar
+
+From left to right:
+
+- **EmDash**, then a switch labelled **Edit mode**.
+- A badge that shows the state of the page once Edit mode is on.
+- A button that opens the page's entry in the admin.
+- **Publish**, when the page has unpublished changes.
+- **×** hides the bar in this browser. It comes back the next time you open the admin, and
+  hiding it also turns Edit mode off.
+
+Signed-in editors also see an **Admin** link at the right of the header. Visitors do not.
+
+## Edit mode
+
+Turn on **Edit mode** to see your saved changes on the real page, in place. Until then the page
+shows the live version, even for you.
+
+<Screen name="start/site-toolbar-edit" alt="The home page with Edit mode on: the bar shows Unpublished changes, a button for the admin and Publish" />
+
+In Edit mode:
+
+- A badge shows **Unpublished changes** when the page has a saved draft, **Draft** for a page that
+  was never published, and **Published** when the page is live with no changes.
+- Pointing at the page's content outlines all of it at once. Selecting it opens the page in the
+  admin, in a new tab: the blocks are changed there, not on the website.
+- A page without a **Hero** block shows its title at the top instead, and that title can be
+  changed in place: select it, type, then press Enter. The change saves as a draft. Esc puts the
+  old title back.
+- The button before **Publish** opens the page's entry in the admin, in a new tab. Use it when a
+  change needs more than the section's text.
+
+:::caution[Publish goes live at once]
+**Publish** on the bar makes every unpublished change on the page live straight away. It does not
+ask you to confirm. To review a change first, use **Preview draft** in the admin instead.
+:::
+
+The website remembers Edit mode, so turn it off when you finish.
+
+## When to use it
+
+This website's pages have **Preview draft** in the admin, which is the best way to check a change
+before publishing. Use the toolbar's Edit mode when you want to see a saved change in the real
+page, on your phone for example, or to fix a typo without opening the admin.
+
+To get the bar, sign in to the admin first, then open the website in the same browser. If the bar
+does not show, you are not signed in.

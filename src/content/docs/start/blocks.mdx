@@ -1,0 +1,69 @@
+---
+title: Building a page from blocks
+description: Add, move, duplicate and delete the sections of a page.
+sidebar:
+  order: 8
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Every page is a stack of blocks. The blocks show on the website from top to bottom, in the order
+you see them in the editor.
+
+**In the admin:** **Content › Pages**, a page, then **Content**
+
+<Screen name="start/editor" alt="The Home page's Content field, with each block closed and an Add block button at the end" />
+
+## The blocks on this site
+
+All the blocks are in one group, **Marketing**. Each has its own article:
+
+| Block | What it is for |
+| --- | --- |
+| [Hero](/blocks/hero/) | The opening section: a headline, buttons and a photo |
+| [Features](/blocks/features/) | A grid of cards with an icon, a title and a short text |
+| [Testimonials](/blocks/testimonials/) | Customer quotes |
+| [Pricing](/blocks/pricing/) | Up to three plans side by side |
+| [FAQ](/blocks/faq/) | Questions that open when selected |
+| [Logo wall](/blocks/logo-wall/) | A row of customer or partner logos |
+| [Text and image](/blocks/text-and-image/) | Copy and a checklist beside a photo |
+| [Stats](/blocks/stats/) | A few large numbers on a dark panel |
+| [Call to action](/blocks/call-to-action/) | A closing section with buttons |
+| [Contact options](/blocks/contact-options/) | Cards that link to an email address or page |
+| [Text](/blocks/text/) | Long-form text with headings and lists |
+
+## Add a block
+
+1. Select **Add block** at the end of the list. The **+** beside a block adds one there instead.
+2. Type in **Search blocks** to narrow the list, or scroll through it.
+3. Select the block you want.
+
+<Screen name="start/add-block" alt="The menu of blocks that opens from Add block, with a search box at the top" />
+
+The new block is added to the page as a draft change. Fill in its fields, then publish the page.
+See [Publishing](/start/saving-and-publishing/#publishing).
+
+## Open, close and reorder
+
+- Blocks start closed. Select a block's header to open it, or use **Expand all** and **Collapse
+  all**.
+- Hover over a block to see its **+** and its drag handle at the left. Drag the handle to move
+  the block.
+- The **⋯** menu at the right of a block offers **Add block above**, **Add block below**,
+  **Duplicate**, **Move up**, **Move down**, **Move to top**, **Move to bottom** and **Delete**.
+
+<Screen name="start/block-menu" alt="The menu of a Hero block, with Add block above, Duplicate, Move and Delete" />
+
+After a **Delete**, a message offers **Undo** for a few seconds. Later, the block's earlier
+versions are still in [Revisions](/start/revisions/).
+
+**Duplicate** copies a block with all its content. Use it when two sections are nearly the same,
+then change the copy.
+
+## Good to know
+
+- A page holds at most 20 blocks.
+- Each block's last field, **Section ID**, gives the section a name that menu links can jump to.
+  See [Menus](/site/menus/).
+- Put one Hero at the top of a page. A Hero directly after another Hero reads as a mistake.
+- A deleted block disappears from the website when you publish the change.

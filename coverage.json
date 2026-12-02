@@ -1,0 +1,251 @@
+{
+  "$schema": "./kit/schema/coverage.schema.json",
+  "items": {
+    "sign-in": {
+      "status": "documented",
+      "title": "Signing in",
+      "where": "/start/signing-in/"
+    },
+    "admin-tour": {
+      "status": "documented",
+      "title": "Finding your way around the admin",
+      "where": "/start/admin-tour/"
+    },
+    "sidebars": {
+      "status": "documented",
+      "title": "Hiding what you don't use",
+      "where": "/start/sidebars/"
+    },
+    "field-kinds": {
+      "status": "documented",
+      "title": "The kinds of field this site uses",
+      "where": "/start/field-kinds/"
+    },
+    "content-lists": {
+      "status": "documented",
+      "title": "Lists of entries",
+      "where": "/start/content-lists/"
+    },
+    "editor": {
+      "status": "documented",
+      "title": "The entry editor",
+      "where": "/start/editor/"
+    },
+    "rich-text": {
+      "status": "documented",
+      "title": "Writing in a rich text field",
+      "where": "/start/rich-text/"
+    },
+    "blocks": {
+      "status": "documented",
+      "title": "Building a page from blocks",
+      "where": "/start/blocks/"
+    },
+    "lists-of-rows": {
+      "status": "documented",
+      "title": "Lists of rows",
+      "where": "/start/lists-of-rows/"
+    },
+    "drafts": {
+      "status": "documented",
+      "title": "Saving and drafts",
+      "where": "/start/saving-and-publishing/#drafts"
+    },
+    "publishing": {
+      "status": "documented",
+      "title": "Publishing",
+      "where": "/start/saving-and-publishing/#publishing"
+    },
+    "site-toolbar": {
+      "status": "documented",
+      "title": "The toolbar on the website",
+      "where": "/start/site-toolbar/"
+    },
+    "scheduling": {
+      "status": "documented",
+      "title": "Publishing later",
+      "where": "/start/scheduling/"
+    },
+    "unpublish-trash": {
+      "status": "documented",
+      "title": "Taking content off the site",
+      "where": "/start/saving-and-publishing/#taking-a-page-off-the-site"
+    },
+    "revisions": {
+      "status": "documented",
+      "title": "Going back to an earlier version",
+      "where": "/start/revisions/"
+    },
+    "edit-locks": {
+      "status": "documented",
+      "title": "Two people on the same entry",
+      "where": "/start/edit-locks/"
+    },
+    "media-library": {
+      "status": "documented",
+      "title": "The media library",
+      "where": "/media/library/"
+    },
+    "preparing-media": {
+      "status": "documented",
+      "title": "Preparing images and videos",
+      "where": "/media/preparing-images/"
+    },
+    "menus": {
+      "status": "documented",
+      "title": "Menus",
+      "where": "/site/menus/"
+    },
+    "widgets": {
+      "status": "not-applicable",
+      "title": "Widget areas",
+      "reason": "The website has no widget areas: discovery's profile.json lists widgetAreas as empty, and the site's layout (site/src/layouts/Base.astro) renders only the four menus. The Widgets screen stays in the admin but has nothing to manage."
+    },
+    "sections": {
+      "status": "not-applicable",
+      "title": "Reusable sections",
+      "reason": "The website has no reusable sections: discovery's profile.json lists sections as empty, and no field or page on the site inserts one. The Sections screen stays in the admin but has nothing to manage."
+    },
+    "bylines": {
+      "status": "not-applicable",
+      "title": "Authors and bylines",
+      "reason": "The website shows no authors: the seed declares no bylines and no taxonomy on any collection (site/seed/seed.json), and no page renders an author. The editor's Bylines panel is described in /start/editor/ as something to leave empty."
+    },
+    "comments": {
+      "status": "not-applicable",
+      "title": "Comments from visitors",
+      "reason": "Comments are not enabled on any collection: the seed declares none and no page renders a comment form. The Comments screen stays in the admin but has nothing to moderate."
+    },
+    "seo-panel": {
+      "status": "documented",
+      "title": "Search engine details of an entry",
+      "where": "/site/seo/"
+    },
+    "redirects": {
+      "status": "documented",
+      "title": "Redirects and addresses that aren't found",
+      "where": "/site/redirects/"
+    },
+    "site-settings": {
+      "status": "documented",
+      "title": "Site settings",
+      "where": "/site/settings/"
+    },
+    "backups": {
+      "status": "documented",
+      "title": "Backups",
+      "where": "/help/developer-areas/#backups"
+    },
+    "users-roles": {
+      "status": "documented",
+      "title": "People and their roles",
+      "where": "/people/users/"
+    },
+    "self-signup": {
+      "status": "documented",
+      "title": "Letting colleagues sign up themselves",
+      "where": "/people/self-signup/"
+    },
+    "admin-language": {
+      "status": "documented",
+      "title": "The admin's own language",
+      "where": "/people/admin-language/"
+    },
+    "developer-areas": {
+      "status": "documented",
+      "title": "Areas for the site's developers",
+      "where": "/help/developer-areas/"
+    },
+    "whats-fixed": {
+      "status": "documented",
+      "title": "What's fixed in the design",
+      "where": "/help/whats-fixed/"
+    },
+    "troubleshooting": {
+      "status": "documented",
+      "title": "When something doesn't look right",
+      "where": "/help/troubleshooting/"
+    },
+    "collection:pages": {
+      "status": "documented",
+      "title": "Collection \"Pages\"",
+      "where": "/pages/your-pages/"
+    },
+    "block:marketing_contact": {
+      "status": "documented",
+      "title": "Block type \"Contact options\"",
+      "where": "/blocks/contact-options/"
+    },
+    "block:marketing_cta": {
+      "status": "documented",
+      "title": "Block type \"Call to action\"",
+      "where": "/blocks/call-to-action/"
+    },
+    "block:marketing_faq": {
+      "status": "documented",
+      "title": "Block type \"FAQ\"",
+      "where": "/blocks/faq/"
+    },
+    "block:marketing_features": {
+      "status": "documented",
+      "title": "Block type \"Features\"",
+      "where": "/blocks/features/"
+    },
+    "block:marketing_hero": {
+      "status": "documented",
+      "title": "Block type \"Hero\"",
+      "where": "/blocks/hero/"
+    },
+    "block:marketing_logos": {
+      "status": "documented",
+      "title": "Block type \"Logo wall\"",
+      "where": "/blocks/logo-wall/"
+    },
+    "block:marketing_pricing": {
+      "status": "documented",
+      "title": "Block type \"Pricing\"",
+      "where": "/blocks/pricing/"
+    },
+    "block:marketing_split": {
+      "status": "documented",
+      "title": "Block type \"Text and image\"",
+      "where": "/blocks/text-and-image/"
+    },
+    "block:marketing_stats": {
+      "status": "documented",
+      "title": "Block type \"Stats\"",
+      "where": "/blocks/stats/"
+    },
+    "block:marketing_testimonials": {
+      "status": "documented",
+      "title": "Block type \"Testimonials\"",
+      "where": "/blocks/testimonials/"
+    },
+    "block:marketing_text": {
+      "status": "documented",
+      "title": "Block type \"Text\"",
+      "where": "/blocks/text/"
+    },
+    "menu:footer_company": {
+      "status": "documented",
+      "title": "Menu \"Company\"",
+      "where": "/site/menus/#company"
+    },
+    "menu:footer_product": {
+      "status": "documented",
+      "title": "Menu \"Product\"",
+      "where": "/site/menus/#product"
+    },
+    "menu:footer_support": {
+      "status": "documented",
+      "title": "Menu \"Support\"",
+      "where": "/site/menus/#support"
+    },
+    "menu:primary": {
+      "status": "documented",
+      "title": "Menu \"Primary Navigation\"",
+      "where": "/site/menus/#primary-navigation"
+    }
+  },
+  "fields": {}
+}

@@ -1,0 +1,61 @@
+{
+  "emdash": "1.6.0",
+  "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1",
+  "astro": "7.4.13",
+  "siteTitle": "Halden",
+  "authMode": "passkey",
+  "signupEnabled": false,
+  "staging": false,
+  "coEditing": false,
+  "marketplace": false,
+  "languages": null,
+  "adminLanguages": null,
+  "hiddenAdminAreas": [],
+  "collections": [
+    "pages"
+  ],
+  "plugins": [],
+  "taxonomies": [
+    {
+      "name": "category",
+      "label": "Categories",
+      "labelSingular": "Category",
+      "hierarchical": true,
+      "collections": [],
+      "locale": "en"
+    },
+    {
+      "name": "tag",
+      "label": "Tags",
+      "labelSingular": "Tag",
+      "hierarchical": false,
+      "collections": [],
+      "locale": "en"
+    }
+  ],
+  "menus": [
+    {
+      "name": "footer_company",
+      "label": "Company",
+      "locale": "en"
+    },
+    {
+      "name": "footer_product",
+      "label": "Product",
+      "locale": "en"
+    },
+    {
+      "name": "footer_support",
+      "label": "Support",
+      "locale": "en"
+    },
+    {
+      "name": "primary",
+      "label": "Primary Navigation",
+      "locale": "en"
+    }
+  ],
+  "widgetAreas": [],
+  "sections": [],
+  "redirects": 0
+}

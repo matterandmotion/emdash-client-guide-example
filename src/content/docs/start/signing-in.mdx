@@ -1,0 +1,78 @@
+---
+title: Signing in
+description: Sign in to the admin with a passkey, and manage the passkeys on your account.
+sidebar:
+  order: 1
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The website's admin uses **passkeys** instead of passwords. A passkey is a sign-in credential your
+browser or password manager keeps for you, unlocked with your fingerprint, face, device PIN or a
+security key.
+
+**In the admin:** the sign-in page, then **Settings › Security**
+
+## The first time
+
+If an administrator invited you, open the invitation link they sent. It asks for your name and
+email address, then offers to create a passkey. Let your browser or password manager save it. The
+invitation works once and expires after 7 days.
+
+If you are the first person setting up a new site, the setup wizard asks for the site details and
+then creates the first account as an **Administrator**.
+
+## Sign in
+
+1. Go to `/_emdash/admin` on the website's address.
+2. Select **Sign in**.
+3. Approve the passkey with your fingerprint, face, device PIN or security key.
+
+Your browser may ask which passkey to use. Choose the one saved for this website.
+
+If **Sign in with email** is offered, the site can also send a one-time sign-in link. Enter your
+email address, open the message, and select **Continue** on the page it opens. The link works
+once and expires after 15 minutes. Email sign-in only appears when the site's email is set up; if
+you don't see it, use your passkey.
+
+## Add a passkey for another device
+
+1. Sign in, then open **Settings › Security**.
+2. Select **Add Passkey**.
+3. Follow the browser's prompt on the new device.
+
+Give each passkey a name you recognise, such as "Work laptop" or "Phone". You can register up to
+10 passkeys, and you can rename or remove them on the same page.
+
+<Screen name="start/security" alt="Security Settings with the Passkeys section, empty here, and the Add Passkey button" />
+
+On your own page, **Passkeys** lists each of your passkeys: its name, whether it is synced
+between your devices, and when it was last used, with buttons to rename or remove it. The remove
+button only shows while you have more than one.
+
+:::tip
+Add a passkey on your phone as well as your computer. If one device is lost or replaced, the other
+still gets you in.
+:::
+
+## When a passkey is lost
+
+A passkey belongs to one website address; a passkey made for another address, or for a test copy
+of the site, won't work here.
+
+- If you still have another passkey or another signed-in device, sign in and add a replacement
+  before removing the old one.
+- If you have lost every passkey, ask another administrator to send you a recovery sign-in link.
+  The site must have email set up for that link to arrive.
+- If you are the only administrator and email is not set up, ask the site's developer for help.
+
+EmDash does not let you remove your last passkey. Add the replacement first.
+
+## What you can change here
+
+Everyone can manage their own passkeys on **Settings › Security**. Administrators can also open
+**Users** to invite people and change their roles. See [People and their
+roles](/people/users/).
+
+The passkey is yours, not the website's: it is not shared with colleagues, and removing one does
+not remove their access.

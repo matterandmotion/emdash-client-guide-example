@@ -1,0 +1,62 @@
+---
+title: Contact
+description: "The Contact page: the heading and the cards that link to the team."
+sidebar:
+  order: 4
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+**Address:** `/contact`
+
+**In the admin:** **Content › Pages**, entry **Contact**
+
+<Screen name="pages/contact" alt="The Contact page: a centred heading, a short text and three cards" />
+
+The Contact page has two blocks:
+
+| Part on the page | Block | Where to change it |
+| --- | --- | --- |
+| "Talk to the Halden team" and the text under it | Hero | [Hero](/blocks/hero/) |
+| The three cards: General questions, Customer support, Sales | Contact options | [Contact options](/blocks/contact-options/) |
+
+<Screen name="pages/admin-contact" alt="The Contact entry in the editor, with the Hero block open" />
+
+## The heading
+
+The **Hero** on this page has no photo and is centred. Its **Headline** and **Subheadline** are
+the text at the top.
+
+## The contact cards
+
+<Screen name="blocks/contact-options" alt="The three contact cards, each with an icon, a title, a short text and an email link" />
+
+To change where a card links:
+
+1. Open the **Contact options** block.
+2. Select a card's row to open it.
+3. **Link** is the address the card goes to. An email address starts with `mailto:`. A page of
+   this site starts with `/`.
+4. **Link text** is what the card shows, such as the email address or "Talk to sales".
+5. Publish the page.
+
+Each card also has a **Title**, a **Description** and an **Icon** from a fixed list: `email`,
+`support`, `sales`, `phone`, `chat`, `location`.
+
+A block holds up to six cards. See [Contact options](/blocks/contact-options/) for every field.
+
+## Where the email goes
+
+The cards are links. They do not send anything by themselves: when someone selects one, their
+email program opens a new message to that address. The website has no contact form.
+
+## What is fixed
+
+The card layout and the icons are part of the design. To add a form or change a card's look,
+email developer@example.com.
+
+## Good to know
+
+- Changes show on the website only after you publish.
+- Keep the page's address (`contact`): the header's **Contact** link, the **Book a demo** button
+  and the footer links point to it.

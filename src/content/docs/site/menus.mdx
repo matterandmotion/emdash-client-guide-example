@@ -1,0 +1,87 @@
+---
+title: Menus
+description: The header links and the three footer columns.
+sidebar:
+  order: 1
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+The website has four menus. One fills the header and three fill the footer columns.
+
+**In the admin:** **Menus**
+
+<Screen name="site/menus" alt="The Menus page with four menus: Company, Product, Support and Primary Navigation" />
+
+Each menu is a card. **Edit** opens its items, and the bin deletes a menu. Inside a menu, the
+pencil next to its title renames it.
+
+| Menu | Where it shows |
+| --- | --- |
+| **Primary Navigation** | The header |
+| **Product** | The first footer column |
+| **Company** | The second footer column |
+| **Support** | The third footer column |
+
+A menu made with **Create Menu** is not shown anywhere on this website. Edit the four that exist.
+
+## Edit the items
+
+<Screen name="site/menu-primary" alt="The Primary Navigation menu open, with six items and their links, and Add Content and Add Custom Link at the top" />
+
+1. Select **Edit** on a menu.
+2. Each row is one link: its text, its address, and any CSS class.
+3. Use the up and down arrows to change the order, **Edit** to change a link, and the bin to
+   remove it.
+4. Select **Add Content** to link to a page, or **Add Custom Link** to type an address.
+
+Deleting an item also deletes any items nested under it, and asks for confirmation first.
+
+## Sections of a page
+
+A link such as `/#platform` goes to the top of the home page and then jumps to the section whose
+**Section ID** is `platform`. To add one:
+
+1. Open the block and fill in its **Section ID**, in lowercase, such as `pricing`.
+2. In the menu, add a custom link with the address `/#pricing`.
+3. Publish the page. The menu is live as soon as you save it.
+
+:::caution[Change both together]
+If a block's **Section ID** changes or the block is removed, the link stops at the top of the
+page. Update the menu at the same time.
+:::
+
+## Primary Navigation
+
+The **Primary Navigation** menu fills the header. Each item is a link in a row, in the order of
+the menu.
+
+An item with the CSS class `button` becomes a button at the right of the header instead. On the
+site, **Book a demo** has this class. Open the item with **Edit** and set **CSS classes** to
+`button`.
+
+On phones, the links move into the menu button, and only the first button stays in the header.
+
+No other CSS class has an effect on this website.
+
+## Product
+
+The **Product** menu fills the first footer column. Its label is the column's heading, which you
+can change with the pencil next to the menu's name. Each item is a line in the column.
+
+## Company
+
+The **Company** menu fills the second footer column, the same way.
+
+## Support
+
+The **Support** menu fills the third footer column. Its items can be email links, starting with
+`mailto:`, as well as pages.
+
+## Good to know
+
+- A footer column with no items disappears from the footer.
+- A link to a page that is unpublished or in the trash is left out of the menu until the page is
+  published again.
+- Menu changes are live as soon as you save them. There is no publish step.
+- The header and footer layout is fixed. Email developer@example.com to change it.

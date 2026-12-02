@@ -1,0 +1,49 @@
+---
+title: Call to action
+description: A closing section with a headline, text and buttons, over a photo or a dark panel.
+sidebar:
+  order: 9
+---
+
+import Fields from '@kit/components/Fields.astro';
+import Screen from '@kit/components/Screen.astro';
+
+The Call to action block closes a page. It has a headline, a short text and up to two buttons,
+set over a photo or on a dark panel.
+
+**In the admin:** a page's **Content**, block **Call to action**
+
+<Screen name="blocks/call-to-action" alt="A Call to action section over a photo, with a headline, text and two buttons" />
+
+## What to put in it
+
+- **Headline** is the section's message.
+- **Body (leave a blank line between paragraphs)** is the short text under it.
+- **Primary button text** and its link make the light button. **Secondary button text** and its
+  link make the darker one beside it.
+- **Background image** is the photo behind the text.
+
+<Fields block="marketing_cta" />
+
+## Change the background photo
+
+1. Open the **Call to action** block.
+2. Under **Background image**, select the picture and choose **Replace**, or remove it and choose
+  a new one.
+3. Publish the page.
+
+The photo is darkened so the text stays readable. Choose a picture that is calm, without fine
+detail behind the text.
+
+## When a field is empty
+
+- Without a **Background image**, the block shows on the dark panel. The Pricing page uses it
+  this way.
+- Empty button fields mean no button.
+- The block needs its **Headline** before the page can be saved.
+
+## Good to know
+
+- Keep the headline short. It is set in large type.
+- The photo is for atmosphere only. Alt text is not needed for it.
+- The layout and colours are fixed. Email developer@example.com to change them.

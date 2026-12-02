@@ -1,0 +1,70 @@
+---
+title: People and their roles
+description: Invite colleagues, choose what they may do, and remove access when they leave.
+sidebar:
+  order: 1
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Everyone who signs in to the admin has an account and a role. The role decides what they can
+change.
+
+**In the admin:** **Users** (administrators only)
+
+<Screen name="people/users" alt="The Users page with one account, its role, status and number of passkeys" />
+
+## The roles
+
+| Role | What they can do on this website |
+| --- | --- |
+| **Administrator** | Everything, including users, menus, redirects and all settings |
+| **Editor** | Change any page and publish it, manage media and menus |
+| **Author** | Create and publish their own pages |
+| **Contributor** | Write drafts of their own pages; an editor publishes them |
+| **Subscriber** | Read only |
+
+The Halden team uses two roles: **Editor** for the people who write and publish pages, and
+**Administrator** for the person who also manages the account.
+
+Editors cannot open **General**, **Social Links** or **SEO** under Settings, nor **Redirects** or
+**Users**. If an editor needs a change there, ask an administrator.
+
+## Invite someone
+
+1. Select **Invite User**.
+2. Enter their email address.
+3. Choose a **Role**. Pick **Editor** unless the person needs to manage the account.
+4. Select **Send Invite**.
+
+<Screen name="people/invite" alt="The Invite User box, with an email address field and a role set to Author" />
+
+The invitation is a link that works once and expires after 7 days. The person opens it and
+creates a passkey. See [Signing in](/start/signing-in/).
+
+If the website cannot send email yet, the admin gives you the link instead. Copy it and send it
+to them yourself.
+
+:::caution[Default role]
+The invite box starts on **Author**. Change it to **Editor** for the marketing team, or the person
+will not be able to edit pages other people created.
+:::
+
+## Change or remove access
+
+Select someone's name to open their account.
+
+- Change the role there.
+- Disable the account when someone leaves the team. They can no longer sign in, and their pages
+  stay.
+
+## Who should be an Administrator
+
+Keep at least two, so someone can always invite people and recover an account. Everyone else
+should be an Editor.
+
+## Good to know
+
+- Each person manages their own passkeys under **Settings › Security**.
+- An administrator who loses every passkey needs another administrator to send a recovery link.
+  See [When a passkey is lost](/start/signing-in/#when-a-passkey-is-lost).

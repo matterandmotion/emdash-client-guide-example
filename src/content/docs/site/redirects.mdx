@@ -1,0 +1,54 @@
+---
+title: Redirects and pages that are not found
+description: Send visitors from an old address to a new one, and see which addresses failed.
+sidebar:
+  order: 3
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+When a page moves to a new address, a **redirect** sends visitors from the old address to the
+new one.
+
+**In the admin:** **Redirects** (administrators only)
+
+<Screen name="site/redirects" alt="The Redirects page with the Redirects and 404 Errors tabs, a New Redirect button and an empty list" />
+
+## The two tabs
+
+- **Redirects** lists the rules. Each shows the old address and the new one.
+- **404 Errors** lists the addresses that visitors asked for and did not find, the most frequent
+  first.
+
+## Redirects the website makes itself
+
+When you publish a page with a changed address, the website adds a redirect from the old address
+to the new one. You do not need to do anything.
+
+To find it, open **Redirects** after the change.
+
+## Add a redirect
+
+1. Select **New Redirect**.
+2. Enter the old address, such as `/old-page`.
+3. Enter the address to send visitors to, such as `/pricing`.
+4. Save.
+
+Use a permanent redirect for a page that has moved for good.
+
+## Deal with a missing page
+
+1. Open the **404 Errors** tab.
+2. Look for addresses that visitors keep asking for.
+3. Add a redirect to the page that replaced it, or mark the address as gone if nothing replaces
+  it. That tells search engines to drop it.
+
+The list shows the most frequently missed addresses. Requests for files, such as a PDF, are not
+in it.
+
+## Good to know
+
+- Redirects work at once. There is no publish step.
+- Only an administrator can add or change them. Ask your administrator if you are an editor.
+- A page that is unpublished, in the trash, or never published shows the website's page-not-found
+  page at its address. See [When something doesn't look right](/help/troubleshooting/).
