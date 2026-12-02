@@ -4,6 +4,8 @@ The guide for Halden's marketing team: how to update the Halden website in the E
 by page, with screenshots. Built with [Starlight](https://starlight.astro.build) and
 [emdash-client-guide-kit](https://github.com/matterandmotion/emdash-client-guide-kit).
 
+**Read it live:** https://emdash-guide-example.matterandmotion.studio
+
 This is a public example of the kit. The website is EmDash's marketing starter (create-emdash
 1.6.0, unchanged), in its own repo:
 [emdash-client-guide-example-site](https://github.com/matterandmotion/emdash-client-guide-example-site).
@@ -46,6 +48,9 @@ update the articles, `npm run shots`, `npm run check`.
 
 ## Publishing
 
-Publishing is the developer's decision. The guide builds to static files in `dist/`
-(`npm run build`), which any static host can serve. It carries `noindex, nofollow`; a public
-example does not need access control.
+This example is public, so it's published without access control: on GitHub Pages, by
+`.github/workflows/pages.yml`, each time `main` changes and `npm run check` passes. Its pages
+still carry `noindex, nofollow`, as every guide's do.
+
+A client's guide stays private, behind access control. The kit's recommended setup is in
+[kit/playbook/08-publishing.md](kit/playbook/08-publishing.md).
