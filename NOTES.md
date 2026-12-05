@@ -93,6 +93,13 @@ Keep it current; it belongs to the guide (the kit never replaces it).
       leaves no long-text field empty, so the guide only names the short-text hint.
     - Revisions: each version's dot and changes take their author's avatar colour (verified: Dev
       Admin's gold vs the seeded version's grey).
+    - Comments on selected text or a picture need a rich text field at the top level of the
+      entry. Halden has none: the Text block's Body is inside the Content blocks field, so on
+      this site comments go only on the whole page or on a field (checked in the 1.7.0 admin's
+      `ContentEditor`, which gives comment support only to top-level rich text fields). The
+      comments panel's empty state still suggests selecting text.
+    - Drafts on the Dashboard counts pages whose status is Draft: not published and not
+      scheduled (the 1.7.0 `getStats` query).
 - Items marked not applicable or deferred that need more than one line of reason:
   - There are no posts, taxonomies, bylines, visitor comments, forms or multilingual content.
 - Sample content: where it came from, and what was changed for privacy:
