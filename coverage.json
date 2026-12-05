@@ -245,6 +245,10 @@
       "status": "documented",
       "title": "Menu \"Primary Navigation\"",
       "where": "/site/menus/#primary-navigation"
+    },
+    "editorial-comments": {
+      "status": "todo",
+      "title": "Comments for colleagues"
     }
   },
   "fields": {}
