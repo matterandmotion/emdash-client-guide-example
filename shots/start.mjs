@@ -23,6 +23,10 @@ export default [
   { name: 'start/site-toolbar', kind: 'site', path: '/', signedIn: true },
   // Edit mode is remembered for the rest of the run once this shot turns it on.
   { name: 'start/site-toolbar-edit', kind: 'site', path: '/', signedIn: true, actions: [['click', 'text=Edit mode'], ['wait', 1500]] },
+  // The comment thread the sample puts on Home's draft change (comments.mdx). The badge's
+  // popover loads its interface on first click; the waits cover that.
+  { name: 'start/comments-editor', entry: HOME, width: 1440, actions: [['click', "[aria-label='Show comments']"], ['wait', 1200], ['click', "text=Does 'worldwide' hold"], ['wait', 800]] },
+  { name: 'start/site-toolbar-comments', kind: 'site', path: '/', signedIn: true, editMode: true, width: 1440, actions: [['wait', 1500], ['click', 'button.emdash-cm-trigger'], ['wait', 4500]] },
   { name: 'start/security', path: '/_emdash/admin/settings/security' },
   { name: 'start/add-block', entry: PRICING, height: 1200, actions: [['click', "button:has-text('Add block')"], ['wait', 800]] },
   { name: 'start/add-block-text', entry: PRICING, actions: [['click', "button:has-text('Add block')"], ['wait', 600], ['click', "input[placeholder*='Search']"], ['press', 'T'], ['press', 'e'], ['press', 'x'], ['press', 't'], ['wait', 800]] },

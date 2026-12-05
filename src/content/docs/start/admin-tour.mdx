@@ -10,19 +10,22 @@ import Screen from '@kit/components/Screen.astro';
 The admin's address is `/_emdash/admin` on the website's address. After you sign in, the
 **Dashboard** opens.
 
-<Screen name="start/admin-dashboard" alt="The Dashboard, with the whole sidebar and the Drafts, Scheduled, Media files and User cards" />
+<Screen name="start/admin-dashboard" alt="The Dashboard: the Overview card with the Drafts, Scheduled, Media files and User counts, the Content card beside it, and Recent Activity below" />
 
 ## The dashboard
 
 The dashboard gives you a quick count and a way back into recent work:
 
-- **Drafts** — entries with changes that are not live yet.
-- **Scheduled** — entries waiting to go live. Select the number to open the **Calendar**.
-- **Media files** — how many files are in the media library.
-- **User** — how many people can sign in to the admin.
+- **Overview** holds the four counts:
+  - **Drafts** — pages that are still drafts, never published. A change waiting on a published
+    page does not count here.
+  - **Scheduled** — pages waiting to go live. Select the number to open the **Calendar**.
+  - **Media files** — how many files are in the media library.
+  - **User** — how many people can sign in to the admin.
 - **Content** — each collection and how many published entries it holds. This site has one,
-  **Pages**.
-- **Recent Activity** — the entries that changed most recently. Select one to open it.
+  **Pages**. On a wide screen it sits beside the Overview.
+- **Recent Activity** — the pages that changed most recently, newest first. Select one to open
+  it.
 
 At the top right, **View Site** opens the website in a new tab. Use it to check what visitors
 see. **Upload Media** opens the media library's upload dialog, and **+ Page** starts a new page.
@@ -39,7 +42,9 @@ The sidebar is in groups:
 
 The website uses **Pages**, **Media**, **Menus**, **Redirects** and **Settings**. Some other
 entries stay in the sidebar from the CMS but have nothing to manage on this site: **Comments**,
-**Widgets**, **Sections**, **Categories**, **Tags** and **Bylines**. **Content Types**, **Byline
+**Widgets**, **Sections**, **Categories**, **Tags** and **Bylines**. (Comments between
+colleagues live in the editor, not in the sidebar's **Comments** screen. See [Comments for
+colleagues](/start/comments/).) **Content Types**, **Byline
 Schema**, **Plugins**, **Import** and the developer settings are for the people who look after the
 site's code. Leave them alone; see [Areas for the site's developers](/help/developer-areas/).
 

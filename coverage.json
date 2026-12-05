@@ -247,8 +247,9 @@
       "where": "/site/menus/#primary-navigation"
     },
     "editorial-comments": {
-      "status": "todo",
-      "title": "Comments for colleagues"
+      "status": "documented",
+      "title": "Comments for colleagues",
+      "where": "/start/comments/"
     }
   },
   "fields": {}
