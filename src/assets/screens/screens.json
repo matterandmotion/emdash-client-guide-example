@@ -1,230 +1,238 @@
 {
   "blocks/call-to-action": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/contact-options": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/faq": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/features": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/hero": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/logo-wall": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/pricing": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/stats": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/testimonials": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/text": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "blocks/text-and-image": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "help/not-found": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "help/settings": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "media/edit-image": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "media/file-details": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "media/library": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "media/used-in": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/about": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/admin-about": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/admin-contact": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/admin-home": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/admin-pricing": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/contact": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/home": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "pages/pricing": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "people/invite": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "people/self-signup": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "people/users": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/entry-seo": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/general-settings": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/menu-primary": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/menus": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/redirects": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/seo-settings": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "site/social-settings": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/add-block": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/add-block-text": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/admin-dashboard": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/block-menu": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/calendar": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
+  },
+  "start/comments-editor": {
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/editor": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/editor-publish": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/editor-revisions": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/editor-scheduled": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/editor-url": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/pages-list": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/repeater": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/repeater-add": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/rich-text": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/schedule-dialog": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/security": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/settings": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/settings-personal": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/sidebars": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/site-toolbar": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
+  },
+  "start/site-toolbar-comments": {
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/site-toolbar-edit": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "start/slash-menu": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   }
 }

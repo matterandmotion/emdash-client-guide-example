@@ -1,0 +1,64 @@
+---
+title: Comments for colleagues
+description: Leave a note on a page for the rest of the team, and answer theirs.
+sidebar:
+  order: 15
+---
+
+import Screen from '@kit/components/Screen.astro';
+
+Comments are notes the team leaves on a page: a question about a change, a suggestion, a
+reminder to check something before it goes live. They are for the team only — visitors never
+see them.
+
+**In the admin:** a page's editor, then **Show comments** (the speech bubble) in the bar
+
+<Screen name="start/comments-editor" alt="The Home entry with the comments panel open: a thread on the Content field, one reply, and a box to write another" />
+
+## Open the comments
+
+**Show comments**, the speech-bubble button in the editor's bar, opens the comments panel beside
+the page. It shows how many threads are still open. A thread is one question and its replies.
+On most screens the panel takes the place of the settings panel while it is open; select the
+button again to bring the settings back. On a very wide screen both stay open.
+
+## Where a comment can go
+
+- **The whole page.** Select **Comment** at the top of the comments panel.
+- **One field.** Point at the field and select the speech bubble at the end of its label row.
+  A field that already has a thread shows a chip with the number of threads instead; select it
+  to open the thread.
+
+On this website, those are the only two places. A comment on selected words or on a picture
+needs a rich text field of the page's own, and Halden's pages have none: all their text is
+inside the blocks of **Content**. Text inside a block cannot take a comment of its own, not even
+a Text block's **Body**. Comment on **Content**, or on the whole page, and say which block you
+mean.
+
+## Reply, resolve, reopen
+
+**Reply** under a thread adds your answer. Type **@** to mention a colleague by name.
+Mentioning someone tells them by email once the website can send email; until then, tell them
+yourself.
+
+**Resolve** — the tick at the top of a thread — closes it when the question is settled. Whoever
+started a thread can resolve and reopen it; an **Editor** or **Administrator** can resolve,
+reopen or delete anyone's thread. Resolved threads stay in the panel behind **Show resolved**.
+
+## Comments on the website
+
+With **Edit mode** on, the parts of the page you can edit show a badge with their open comments
+— a small amber bubble with the number. On this website a page's content is one part, so its
+badge sits at the top right of the page, next to the header, and opens the comments on
+**Content**. Select it to read the thread, reply, resolve it, or start one. See [The toolbar on
+the website](/start/site-toolbar/).
+
+<Screen name="start/site-toolbar-comments" alt="Edit mode on the home page: the amber badge with the number of open comments, and the thread it opens" />
+
+A comment made on the website lands on the same page in the admin, so the whole team sees it
+either way.
+
+:::tip[Not the Comments screen]
+**Comments** in the admin's sidebar is for comments from visitors. This website has none, so
+that screen stays empty. The comments described here live in the editor and in Edit mode.
+:::

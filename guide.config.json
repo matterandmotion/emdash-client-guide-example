@@ -11,8 +11,8 @@
   },
   "contact": "developer@example.com",
   "documented": {
-    "emdash": "1.6.0",
-    "siteCommit": "009b708bbd924937dcc0a0a5252c6369ea363fd1"
+    "emdash": "1.7.0",
+    "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1"
   },
   "privacy": {
     "allow": []
