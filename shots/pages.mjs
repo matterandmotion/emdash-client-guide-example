@@ -9,7 +9,7 @@ export default [
   { name: 'pages/contact', kind: 'site', path: '/contact' },
   { name: 'pages/about', kind: 'site', path: '/about' },
   { name: 'pages/admin-home', entry: HOME, actions: [['click', "button:has-text('Expand all')"], ['wait', 800]] },
-  { name: 'pages/admin-pricing', entry: PRICING, actions: [['click', "button:has-text('Expand all')"], ['wait', 800]] },
-  { name: 'pages/admin-contact', entry: CONTACT, actions: [['click', "button:has-text('Expand all')"], ['wait', 800]] },
+  { name: 'pages/admin-pricing', entry: PRICING, actions: [['click', "button:has-text('Expand all')"], ['wait', 600], ['click', 'h1'], ['wait', 200]] },
+  { name: 'pages/admin-contact', entry: CONTACT, actions: [['click', "button:has-text('Expand all')"], ['wait', 600], ['click', 'h1'], ['wait', 200]] },
   { name: 'pages/admin-about', entry: ABOUT },
 ];
