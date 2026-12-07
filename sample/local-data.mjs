@@ -5,7 +5,8 @@
  * It gives the guide's screenshots the states its articles describe:
  * - a draft change on the published Home page, not yet live (drafts, Publish changes, Revisions);
  * - an About page with a Text block, the site's only rich-text field;
- * - a Privacy notice page scheduled to go live later (scheduling, the Calendar, status labels).
+ * - a Privacy notice page scheduled to go live later (scheduling, the Calendar, status labels);
+ * - a comment thread on Home's draft change (comments for colleagues, EmDash 1.7 and later).
  *
  * The scheduled page goes live by itself once its time passes. When it has, the screenshots of
  * scheduling show the wrong state: run `npm run site -- reset` to make the sample again.
@@ -40,6 +41,20 @@ Halden reads meter and building data on behalf of the organisations that own or 
 `.trim();
 
 const textBlock = (key, headline, body) => ({ _type: 'marketing_text', _version: 1, _key: key, headline, body });
+
+// The EmDash API, with the admin token (kit/templates/local-data.mjs explains).
+const api = (url, token, method, path, body) =>
+  fetch(`${url}/_emdash/api${path}`, {
+    method,
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'X-EmDash-Request': '1' },
+    body: body === undefined ? undefined : JSON.stringify(body),
+  }).then(async (response) => {
+    const json = await response.json().catch(() => null);
+    if (!response.ok || json?.success === false) {
+      throw new Error(`${method} ${path}: ${response.status} ${JSON.stringify(json?.error ?? json)}`);
+    }
+    return json?.data ?? json;
+  });
 
 export default async function addLocalData({ url, token, emdash, log }) {
   // 1. A draft change on the published Home page: one collapsed block's headline changes, so the
@@ -88,4 +103,17 @@ export default async function addLocalData({ url, token, emdash, log }) {
   } else {
     log(`  a Privacy notice page scheduled for ${scheduledAt.toISOString()}`);
   }
+
+  // 4. A comment thread on Home, on the draft change above: an editor asks about the changed
+  //    headline, the colleague who made it answers. Editorial comments arrived in EmDash 1.7;
+  //    an anchor is { type: 'entry' } or { type: 'field', field: '<field slug>' }. The local
+  //    copy's own user writes both sides.
+  const thread = await api(url, token, 'POST', `/content/pages/${home.id}/threads`, {
+    anchor: { type: 'field', field: 'content' },
+    body: "Does 'worldwide' hold? The wall shows the same six companies as before.",
+  });
+  await api(url, token, 'POST', `/content/pages/${home.id}/threads/${thread.id}/comments`, {
+    body: 'It does — Arden Hotels and Westmere have opened sites abroad this year.',
+  });
+  log('  a comment thread on Home (open, one reply)');
 }
