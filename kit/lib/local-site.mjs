@@ -42,6 +42,15 @@ export const writeState = (state) => {
 /** The local copy's address and sign-in token, written by `kit site`. */
 export const readSession = () => readJson(PATHS.session, null);
 
+/**
+ * The website's Cloudflare config, in any of its forms: Wrangler's files, or cloudflare.config.ts
+ * (the Cloudflare CLI's, which EmDash's Cloudflare starters use from 1.8).
+ */
+export const CLOUDFLARE_CONFIGS = ['wrangler.jsonc', 'wrangler.json', 'wrangler.toml', 'cloudflare.config.ts', 'cloudflare.config.mts', 'cloudflare.config.js', 'cloudflare.config.mjs'];
+
+/** The text of every Cloudflare config file in `dir`, joined. */
+export const cloudflareConfig = (dir) => CLOUDFLARE_CONFIGS.map((f) => (existsSync(join(dir, f)) ? readFileSync(join(dir, f), 'utf8') : '')).join('\n');
+
 /** Environment variables that could point the local copy at real resources. */
 const UNSAFE_ENV = /^(CLOUDFLARE_|CF_|EMDASH_|DATABASE_URL$|NODE_ENV$)/;
 
@@ -49,9 +58,12 @@ const UNSAFE_ENV = /^(CLOUDFLARE_|CF_|EMDASH_|DATABASE_URL$|NODE_ENV$)/;
  * The environment the local copy runs in: no Cloudflare credentials, no EmDash or database
  * settings from this shell, and an empty config folder, so Wrangler finds no saved login.
  * `forInstall` keeps the normal config folder, which package managers read registry settings from.
+ * The server runs in UTC, as hosted servers do: dates the website's pages print come out as they
+ * do live, not in the developer's own time zone, which screenshots would otherwise give away.
  */
 export function safeEnv({ forInstall = false } = {}) {
   const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => !UNSAFE_ENV.test(k)));
+  env.TZ = 'UTC';
   env.WRANGLER_SEND_METRICS = 'false';
   env.ASTRO_TELEMETRY_DISABLED = '1';
   if (!forInstall) {
@@ -69,9 +81,8 @@ export function safetyNotes() {
   }
   const envFiles = existsSync(PATHS.site) ? readdirSync(PATHS.site).filter((f) => /^(\.env|\.dev\.vars)/.test(f) && !/example|sample|template/.test(f)) : [];
   if (envFiles.length) notes.push(`The website repo commits ${envFiles.join(', ')}; the local copy reads it. Check it holds no real credentials.`);
-  const wrangler = ['wrangler.jsonc', 'wrangler.json', 'wrangler.toml'].map((f) => (existsSync(join(PATHS.site, f)) ? readFileSync(join(PATHS.site, f), 'utf8') : '')).join('\n');
-  if (/["']?(remote|experimental_remote)["']?\s*[:=]\s*true/.test(wrangler)) {
-    notes.push('The website\'s Wrangler config marks a binding as remote: in dev it would use the real Cloudflare resource. The local copy has no Cloudflare login, so it should fail to connect rather than reach it; check with the developer before going on.');
+  if (/["']?(remote|experimental_remote)["']?\s*[:=]\s*true/.test(cloudflareConfig(PATHS.site))) {
+    notes.push('The website\'s Cloudflare config marks a binding as remote: in dev it would use the real Cloudflare resource. The local copy has no Cloudflare login, so it should fail to connect rather than reach it; check with the developer before going on.');
   }
   return notes;
 }
@@ -176,12 +187,22 @@ export async function startServer(port) {
   const astro = binOf(PATHS.site, 'astro');
   let started = false;
   if (supportsBackground(astro, env)) {
-    const result = spawnSync(process.execPath, [astro.file, 'dev', '--background', '--port', String(port)], { cwd: PATHS.site, env, encoding: 'utf8' });
-    const output = (result.stderr || result.stdout).trim();
-    started = result.status === 0;
-    // astro gives a background server 30 seconds, which a first start (dependencies to
-    // optimise, a fresh database) can need more than: then start it ourselves, without a limit
-    if (!started && !/failed to start within/.test(output)) throw new KitError(`astro dev didn't start:\n${output.split('\n').slice(-15).join('\n')}`);
+    // Right after a stop, the old server's processes can still be letting go, and the new one
+    // exits before it's ready; a second try a few seconds later starts it.
+    for (let attempt = 1; !started; attempt++) {
+      const result = spawnSync(process.execPath, [astro.file, 'dev', '--background', '--port', String(port)], { cwd: PATHS.site, env, encoding: 'utf8' });
+      const output = (result.stderr || result.stdout).trim();
+      started = result.status === 0;
+      // astro gives a background server 30 seconds, which a first start (dependencies to
+      // optimise, a fresh database) can need more than: then start it ourselves, without a limit
+      if (started || /failed to start within/.test(output)) break;
+      if (attempt === 1) {
+        await new Promise((r) => setTimeout(r, 3000));
+        continue;
+      }
+      const tail = devLogTail();
+      throw new KitError(`astro dev didn't start, twice:\n${output.split('\n').slice(-15).join('\n')}${tail ? `\nThe end of its log (.local-site/site/.astro/dev.log):\n${tail}` : ''}`);
+    }
   }
   if (!started) {
     const log = openSync(PATHS.devLog, 'w');
@@ -208,8 +229,8 @@ export function stopServer() {
 }
 
 /**
- * The website's public host names, as far as its config files say: Wrangler routes and
- * EMDASH_SITE_URL, and Astro's `site`. Screenshots block requests to them, so nothing reaches the
+ * The website's public host names, as far as its config files say: Cloudflare routes, custom
+ * domains and EMDASH_SITE_URL, and Astro's `site`. Screenshots block requests to them, so nothing reaches the
  * live site even when the copy writes absolute URLs into its pages.
  */
 export function publicHosts(dir = PATHS.site) {
@@ -221,9 +242,13 @@ export function publicHosts(dir = PATHS.site) {
       hosts.add(new URL(/^https?:\/\//.test(cleaned) ? cleaned : `https://${cleaned}`).hostname);
     } catch {}
   };
-  const wrangler = ['wrangler.jsonc', 'wrangler.json', 'wrangler.toml'].map(read).join('\n');
-  for (const m of wrangler.matchAll(/["']?pattern["']?\s*[:=]\s*["']([^"']+)["']/g)) addUrl(m[1]);
-  for (const m of wrangler.matchAll(/["']?EMDASH_SITE_URL["']?\s*[:=]\s*["']([^"']+)["']/g)) addUrl(m[1]);
+  const cloudflare = cloudflareConfig(dir);
+  for (const m of cloudflare.matchAll(/["']?(?:pattern|hostname)["']?\s*[:=]\s*["'`]([^"'`]+)["'`]/g)) addUrl(m[1]);
+  for (const m of cloudflare.matchAll(/["']?EMDASH_SITE_URL["']?\s*[:=]\s*["'`]([^"'`]+)["'`]/g)) addUrl(m[1]);
+  // cloudflare.config.ts: domains: ["example.com", { hostname: "app.example.com", … }]
+  for (const list of cloudflare.matchAll(/\bdomains\s*:\s*\[([\s\S]*?)\]/g)) {
+    for (const m of list[1].matchAll(/["'`]([a-z0-9*][a-z0-9.*-]*\.[a-z]{2,})["'`]/gi)) addUrl(m[1]);
+  }
   const astro = ['astro.config.mjs', 'astro.config.ts', 'astro.config.js'].map(read).join('\n');
   for (const m of astro.matchAll(/\bsite\s*:\s*["'`](https?:\/\/[^"'`]+)["'`]/g)) addUrl(m[1]);
   for (const local of ['localhost', '127.0.0.1']) hosts.delete(local);
@@ -289,6 +314,17 @@ export async function devSignIn(url) {
     if (cause) throw new KitError(`${err.message}\nEmDash's dev log says (applying the seed happens here):\n${cause}`);
     throw err;
   }
+}
+
+/** The last lines of astro's background dev log, without stack traces: why the server stopped. */
+export function devLogTail(lines = 8, file = join(PATHS.site, '.astro', 'dev.log')) {
+  if (!existsSync(file)) return '';
+  return readFileSync(file, 'utf8')
+    .split('\n')
+    .filter((line) => line.trim() && !/^\s+at /.test(line) && !/^\s*(Location|Stack trace):\s*$/.test(line) && !/node_modules\//.test(line))
+    .slice(-lines)
+    .map((l) => `  ${l.trim()}`)
+    .join('\n');
 }
 
 /** The error lines at the end of the local copy's dev server log, if any. */

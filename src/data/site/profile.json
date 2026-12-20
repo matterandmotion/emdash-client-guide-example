@@ -1,6 +1,6 @@
 {
-  "emdash": "1.7.0",
-  "siteCommit": "2f678c50b67034812ad03036eaa8d26ba3ea97c1",
+  "emdash": "1.8.0",
+  "siteCommit": "2e5691a0de32d10e0d1698c3a06e3f8870703e62",
   "astro": "7.4.13",
   "siteTitle": "Halden",
   "authMode": "passkey",

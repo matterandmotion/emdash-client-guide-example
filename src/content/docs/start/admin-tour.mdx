@@ -10,18 +10,19 @@ import Screen from '@kit/components/Screen.astro';
 The admin's address is `/_emdash/admin` on the website's address. After you sign in, the
 **Dashboard** opens.
 
-<Screen name="start/admin-dashboard" alt="The Dashboard: the Overview card with the Drafts, Scheduled, Media files and User counts, the Content card beside it, and Recent Activity below" />
+<Screen name="start/admin-dashboard" alt="The Dashboard as an Administrator sees it, with the whole sidebar and the Overview card with the Drafts, Scheduled, Media files and Users counts, the Content card beside it, and Recent Activity below" />
 
 ## The dashboard
 
 The dashboard gives you a quick count and a way back into recent work:
 
-- **Overview** holds the four counts:
+- **Overview** holds up to four counts, depending on your role and on the site:
   - **Drafts** — pages that are neither published nor scheduled. A change waiting on a
     published page does not count here.
-  - **Scheduled** — pages waiting to go live. Select the number to open the **Calendar**.
+  - **Scheduled** — pages waiting to go live. Select the number to open the **Calendar**. It
+    shows only while something is scheduled.
   - **Media files** — how many files are in the media library.
-  - **User** — how many people can sign in to the admin.
+  - **Users** — how many people can sign in to the admin. Only Administrators see this count.
 - **Content** — each collection and how many published entries it holds. This site has one,
   **Pages**. On a wide screen it sits to the right of the Overview.
 - **Recent Activity** — the pages that changed most recently, newest first. Select one to open
@@ -32,13 +33,20 @@ see. **Upload Media** opens the media library's upload dialog, and **+ Page** st
 
 ## The sidebar
 
-The sidebar is in groups:
+The sidebar is in groups, and what it shows depends on your role. This guide's screenshots are
+an Administrator's, who sees everything below, and in the page editor also the **Ownership**
+panel. Editors see less:
 
-- **Content** — **Pages** and **Media**.
-- **Manage** — **Comments**, **Menus**, **Redirects**, **Widgets**, **Sections**, **Categories**,
-  **Tags** and **Bylines**.
-- **Admin** — **Content Types**, **Byline Schema**, **Users**, **Plugins** and **Import**.
-- **Settings** — the site and account settings, at the bottom.
+- At the top, **Dashboard** and **Calendar**. Everyone sees these.
+- **Content** — **Pages** and **Media**. Everyone sees these.
+- **Manage** — **Comments**, **Menus**, **Widgets**, **Sections**, **Categories**, **Tags** and
+  **Bylines**. Editors and Administrators see these. **Redirects** is also in this group, for
+  Administrators only.
+- **Admin** — **Content Types**, **Byline Schema**, **Users**, **Plugins**, **Import** and, last,
+  **Settings**: the site's settings. Administrators only.
+
+Editors reach their own settings (passkeys, the sidebar, the admin's language) through their name
+at the top right: **Security Settings**, **Settings** and **Log out**.
 
 The website uses **Pages**, **Media**, **Menus**, **Redirects** and **Settings**. Some other
 entries stay in the sidebar from the CMS but have nothing to manage on this site: **Comments**,
@@ -72,7 +80,8 @@ Select **Add New** to create a page, or select a title to edit it. The list is d
 
 Opening a page shows its fields on the left and its settings panels on the right. The bar at the
 top holds the view and publishing controls. The panels you see on this site are **Publish**,
-**URL & language**, **Ownership**, **Bylines**, **SEO** and **Revisions**. **Translations** and
+**URL & language**, **Ownership** (Administrators only), **Bylines** (Editors and up), **SEO** and
+**Revisions**. **Translations** and
 **Taxonomies** do not appear because the site has one language and no taxonomies.
 
 Read [The entry editor](/start/editor/) next.
