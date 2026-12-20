@@ -13,7 +13,8 @@ The website has four menus. One fills the header and three fill the footer colum
 
 <Screen name="site/menus" alt="The Menus page with four menus: Company, Product, Support and Primary Navigation" />
 
-Each menu is a card. Select it to open its items. The **⋯** menu on the card holds **Delete**.
+Each menu is a card. Select it to open its items. The **⋯** menu on the card holds **Edit**,
+which opens it too, and **Delete**.
 Inside a menu, the pencil next to its title renames it.
 
 Editors and Administrators both see **Menus**.
@@ -33,9 +34,11 @@ A menu made with **Create Menu** is not shown anywhere on this website. Edit the
 
 Each row is one link: its text and its address. Select a menu to open it, then:
 
-1. To change the order, drag a row by its handle, or use **Move up** and **Move down** in the
-   row's **⋯** menu. With the keyboard, press Space on the handle to pick the row up, move it
-   with the arrow keys, and press Space again to drop it.
+1. To change the order, use **Move up** and **Move down** in the row's **⋯** menu, or drag the
+   row by its handle straight up or down. Dragging it to the right puts it inside the row above,
+   and it then disappears from the website. With the keyboard, press Space on the handle to
+   pick the row up, move it with the up and down arrow keys only (left and right change the
+   nesting), and press Space again to drop it.
 2. To change a link, open the row's **⋯** menu and select **Edit**.
 3. To remove a link, open the **⋯** menu and select **Delete**.
 
@@ -61,6 +64,8 @@ Deleting an item also deletes any items nested under it, and asks for confirmati
 - **CSS classes**: see [Primary Navigation](#primary-navigation) below. There is no **Parent**
   field here; to nest an item, use **Indent** in the **⋯** menu.
 
+Then select **Save**.
+
 A row that says **In trash** or **Not found** links to a page that is gone. Change its link or
 delete it.
 
@@ -75,8 +80,8 @@ Select **Add items**, at the top right. One box adds several links at once.
    <Screen name="site/menu-add-sources" alt="The source list in the Add items box: Pages, Categories, Tags, Listing pages, Custom link and Heading" width={520} />
 
    - **Pages**: the website's pages. Tick the ones you want.
-   - **Listing pages**: a collection's own list page. This website has none, so there is
-     nothing to add here.
+   - **Listing pages**: offers **All Pages** (`/pages/`). This website has no such page, so
+     that link would show the page-not-found page. Don't use it.
    - **Custom link**: type a label and an address, such as `/#pricing` or `mailto:…`.
    - **Heading**: an item with no link. Don't use it on this website: the header and footer
      draw every item as a link, so a heading would be a link that goes nowhere. A footer
@@ -85,7 +90,8 @@ Select **Add items**, at the top right. One box adds several links at once.
 2. Search, and tick as many as you like. The count shows at the bottom right.
 3. Under **Add to**, keep **Top level**, or choose an item to put the new ones inside it. This
    website draws only the top level of each menu, so keep **Top level**.
-4. Select **Add items**.
+4. Select the button at the bottom right. It counts what you ticked, such as **Add 1 item**
+   or **Add 3 items**.
 
 Then put the new items in order, as above. The home page is listed as `/home`; visitors who
 follow that address are sent on to `/`. To link straight to the home page, use a custom link to
@@ -97,7 +103,8 @@ A link such as `/#platform` goes to the top of the home page and then jumps to t
 **Section ID** is `platform`. To add one:
 
 1. Open the block and fill in its **Section ID**, in lowercase, such as `pricing`.
-2. In the menu, select **Add items**, choose **Custom link** and enter the address `/#pricing`.
+2. In the menu, select **Add items**, choose **Custom link**, enter a **Label** and the address
+   `/#pricing`, then select **Add 1 item**.
 3. Publish the page. The menu is live as soon as you save it.
 
 :::caution[Change both together]

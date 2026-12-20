@@ -7,7 +7,7 @@ by page, with screenshots. Built with [Starlight](https://starlight.astro.build)
 **Read it live:** https://emdash-guide-example.matterandmotion.studio
 
 This is a public example of the kit. The website is EmDash's marketing starter (create-emdash
-1.6.0, since updated to EmDash 1.7.0 and otherwise unchanged), in its own repo:
+1.6.0, since updated to EmDash 1.7.0 and 1.8.0 and otherwise unchanged), in its own repo:
 [emdash-client-guide-example-site](https://github.com/matterandmotion/emdash-client-guide-example-site).
 Halden, its customers and its people are the starter's fictional content. There is no real
 client and no live site, so nothing here needs access control.
@@ -19,9 +19,12 @@ client and no live site, so nothing here needs access control.
 - **Updated to EmDash 1.7 by GLM 5.3 Flash** in opencode, following the kit's
   [refresh playbook](kit/playbook/07-refresh.md): the new article on comments for colleagues,
   the articles 1.7 changed, and every screenshot retaken.
-- **Reviewed and finished by Claude** (Opus 5.5) in Claude Code, both times. It checked the
-  articles against EmDash 1.7 and the website's code, looked at every screenshot, and fixed what
-  was wrong or misleading.
+- **Updated to EmDash 1.8 by Claude Sonnet 5.5** in Claude Code: the kit updated to 0.6.0, the
+  menus article rewritten for the new menu editor, what each role sees corrected, and every
+  screenshot retaken.
+- **Reviewed and finished by Claude** (Opus 5.5) in Claude Code, each time. It checked the
+  articles against the EmDash version and the website's code, looked at every screenshot, and
+  fixed what was wrong or misleading.
 
 ## Working on it
 
