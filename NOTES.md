@@ -100,6 +100,34 @@ Keep it current; it belongs to the guide (the kit never replaces it).
       comments panel's empty state still suggests selecting text.
     - Drafts on the Dashboard counts pages whose status is Draft: not published and not
       scheduled (the 1.7.0 `getStats` query).
+  - EmDash 1.8.0 checks (refresh, December 2026; the site's only change was the EmDash bump):
+    - The menu editor is new: **Add items** (sources Pages, Categories, Tags, Listing pages,
+      Custom link, Heading), a **⋯** menu per item (Edit, Add item inside, Move up/down,
+      Indent, Outdent, Delete), and an Edit box with Label, Link (with **Use the page** for a
+      typed address), Open in new tab and CSS classes. The site's layout draws only top-level
+      items, each as a link with `item.url`, so Heading and nested items don't work on this site
+      (`site/src/layouts/Base.astro`); the guide says so.
+    - Settings › Cache exists (Admins); it is named in Areas for the site's developers.
+    - The site turns off neither 404 logging (`notFoundLog`) nor any admin area, and none of its
+      image fields offers a dark mode variant, so those 1.8 changes are not in the guide beyond
+      a line in the field kinds article.
+    - Roles: the local copy has one Admin, so no Editor's admin was opened. The review checked
+      every role statement against EmDash 1.8.0's admin source (sidebar `minRole`, route guards,
+      `Settings.tsx`, `Header.tsx`, the editor's panels) and its permissions (`rbac.ts`). An
+      Editor's **Settings** (from their name at the top right) holds only Security and Personal
+      (Sidebars, Language); General, Social Links, SEO and Cache are Admin-only.
+    - **Listing pages** in Add items offers **All Pages** (`/pages/`). The site has no such page
+      (it shows the 404 page), so the guide says not to use it.
+    - Dragging a menu row sideways, or the left and right arrow keys, nests it, and nested items
+      don't show on this site; the guide says to move rows straight up or down.
+- Role rule for new articles: say which role each step is for. Screenshots are taken as an
+  Administrator, so every admin shot shows the Administrator's sidebar (Redirects, the Admin
+  group and Settings) and, in the editor, the Ownership panel. The admin tour says so once.
+  Where an Administrator-only part is what a shot is about (Settings, Users, Redirects, the
+  Users count, the Sidebars list), its alt text says so. Where the shot is about something
+  Editors use too and the sidebar adds nothing, leave the sidebar out (`selector: 'main'`, or
+  the dialog), as the menu shots do. Editors reach their own settings through their name at the
+  top right.
 - Items marked not applicable or deferred that need more than one line of reason:
   - There are no posts, taxonomies, bylines, visitor comments, forms or multilingual content.
 - Sample content: where it came from, and what was changed for privacy:

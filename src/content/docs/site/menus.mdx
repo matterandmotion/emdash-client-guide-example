@@ -13,8 +13,11 @@ The website has four menus. One fills the header and three fill the footer colum
 
 <Screen name="site/menus" alt="The Menus page with four menus: Company, Product, Support and Primary Navigation" />
 
-Each menu is a card. **Edit** opens its items, and the bin deletes a menu. Inside a menu, the
-pencil next to its title renames it.
+Each menu is a card. Select it to open its items. The **⋯** menu on the card holds **Edit**,
+which opens it too, and **Delete**.
+Inside a menu, the pencil next to its title renames it.
+
+Editors and Administrators both see **Menus**.
 
 | Menu | Where it shows |
 | --- | --- |
@@ -27,15 +30,72 @@ A menu made with **Create Menu** is not shown anywhere on this website. Edit the
 
 ## Edit the items
 
-<Screen name="site/menu-primary" alt="The Primary Navigation menu open, with six items and their links, and Add Content and Add Custom Link at the top" />
+<Screen name="site/menu-primary" alt="The Primary Navigation menu open, with six items, each with its link and a ⋯ button, and Add items at the top right" />
 
-1. Select **Edit** on a menu.
-2. Each row is one link: its text, its address, and any CSS class.
-3. Use the up and down arrows to change the order, **Edit** to change a link, and the bin to
-   remove it.
-4. Select **Add Content** to link to a page, or **Add Custom Link** to type an address.
+Each row is one link: its text and its address. Select a menu to open it, then:
+
+1. To change the order, use **Move up** and **Move down** in the row's **⋯** menu, or drag the
+   row by its handle straight up or down. Dragging it to the right puts it inside the row above,
+   and it then disappears from the website. With the keyboard, press Space on the handle to
+   pick the row up, move it with the up and down arrow keys only (left and right change the
+   nesting), and press Space again to drop it.
+2. To change a link, open the row's **⋯** menu and select **Edit**.
+3. To remove a link, open the **⋯** menu and select **Delete**.
+
+<Screen name="site/menu-item-menu" alt="The ⋯ menu of the Pricing item, with Edit, Add item inside, Move up, Move down, Indent, Outdent and Delete" />
+
+The **⋯** menu also has **Add item inside**, **Indent** and **Outdent** for nesting. The website
+draws only the top level of each menu, so an item nested inside another does not show. Leave
+them alone here.
 
 Deleting an item also deletes any items nested under it, and asks for confirmation first.
+
+### Change a link
+
+<Screen name="site/menu-item-edit" alt="The Edit menu item box for Pricing, with Label, Link, Open in new tab and CSS classes" />
+
+**Edit** opens a box with:
+
+- **Label**: the text people see.
+- **Link**: search the website's pages, or type an address. Typed addresses such as `/pricing`
+  stop working if the page's address changes. When the box says so, select **Use the page** to
+  link to the page itself instead, and the link follows the page.
+- **Open in new tab**.
+- **CSS classes**: see [Primary Navigation](#primary-navigation) below. There is no **Parent**
+  field here; to nest an item, use **Indent** in the **⋯** menu.
+
+Then select **Save**.
+
+A row that says **In trash** or **Not found** links to a page that is gone. Change its link or
+delete it.
+
+### Add links
+
+Select **Add items**, at the top right. One box adds several links at once.
+
+<Screen name="site/menu-add-items" alt="The Add items box listing the website's pages with a search box, an Add to choice set to Top level, and the Add items button" />
+
+1. Choose where to pick from. The first list shows the sources:
+
+   <Screen name="site/menu-add-sources" alt="The source list in the Add items box: Pages, Categories, Tags, Listing pages, Custom link and Heading" width={520} />
+
+   - **Pages**: the website's pages. Tick the ones you want.
+   - **Listing pages**: offers **All Pages** (`/pages/`). This website has no such page, so
+     that link would show the page-not-found page. Don't use it.
+   - **Custom link**: type a label and an address, such as `/#pricing` or `mailto:…`.
+   - **Heading**: an item with no link. Don't use it on this website: the header and footer
+     draw every item as a link, so a heading would be a link that goes nowhere. A footer
+     column's heading is the menu's own name instead (see [Product](#product)).
+   - **Categories** and **Tags**: this website has none, so they are empty.
+2. Search, and tick as many as you like. The count shows at the bottom right.
+3. Under **Add to**, keep **Top level**, or choose an item to put the new ones inside it. This
+   website draws only the top level of each menu, so keep **Top level**.
+4. Select the button at the bottom right. It counts what you ticked, such as **Add 1 item**
+   or **Add 3 items**.
+
+Then put the new items in order, as above. The home page is listed as `/home`; visitors who
+follow that address are sent on to `/`. To link straight to the home page, use a custom link to
+`/`.
 
 ## Sections of a page
 
@@ -43,7 +103,8 @@ A link such as `/#platform` goes to the top of the home page and then jumps to t
 **Section ID** is `platform`. To add one:
 
 1. Open the block and fill in its **Section ID**, in lowercase, such as `pricing`.
-2. In the menu, add a custom link with the address `/#pricing`.
+2. In the menu, select **Add items**, choose **Custom link**, enter a **Label** and the address
+   `/#pricing`, then select **Add 1 item**.
 3. Publish the page. The menu is live as soon as you save it.
 
 :::caution[Change both together]
@@ -57,7 +118,7 @@ The **Primary Navigation** menu fills the header. Each item is a link in a row, 
 the menu.
 
 An item with the CSS class `button` becomes a button at the right of the header instead. On the
-site, **Book a demo** has this class. Open the item with **Edit** and set **CSS classes** to
+site, **Book a demo** has this class. Open the item's **⋯** menu, select **Edit** and set **CSS classes** to
 `button`.
 
 On phones, the links move into the menu button, and only the first button stays in the header.
