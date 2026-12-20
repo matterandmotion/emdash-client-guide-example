@@ -100,6 +100,24 @@ Keep it current; it belongs to the guide (the kit never replaces it).
       comments panel's empty state still suggests selecting text.
     - Drafts on the Dashboard counts pages whose status is Draft: not published and not
       scheduled (the 1.7.0 `getStats` query).
+  - EmDash 1.8.0 checks (refresh, December 2026; the site's only change was the EmDash bump):
+    - The menu editor is new: **Add items** (sources Pages, Categories, Tags, Listing pages,
+      Custom link, Heading), a **⋯** menu per item (Edit, Add item inside, Move up/down,
+      Indent, Outdent, Delete), and an Edit box with Label, Link (with **Use the page** for a
+      typed address), Open in new tab and CSS classes. The site's layout draws only top-level
+      items, each as a link with `item.url`, so Heading and nested items don't work on this site
+      (`site/src/layouts/Base.astro`); the guide says so.
+    - Settings › Cache exists (Admins); it is named in Areas for the site's developers.
+    - The site turns off neither 404 logging (`notFoundLog`) nor any admin area, and none of its
+      image fields offers a dark mode variant, so those 1.8 changes are not in the guide beyond
+      a line in the field kinds article.
+    - Not checked (the local copy has one Admin, no other roles): the role statements follow
+      `kit/playbook/03-plan.md › What each role sees` and `rbac.ts` in the installed EmDash
+      (permissions), not an Editor's own admin.
+- Role rule for new articles: say which role each step is for, and say in a screenshot's alt text
+  when it shows something only Administrators see (the sidebar's Redirects, Admin group and
+  Settings, Ownership, the Users count). Editors reach their own settings through their name at
+  the top right.
 - Items marked not applicable or deferred that need more than one line of reason:
   - There are no posts, taxonomies, bylines, visitor comments, forms or multilingual content.
 - Sample content: where it came from, and what was changed for privacy:
