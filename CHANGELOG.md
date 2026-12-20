@@ -4,6 +4,122 @@ What each version of the kit does, for developers deciding whether to bring a gu
 folder up to date (`npm run kit -- update`). A guide never has to update: it keeps working with
 the kit it was made with.
 
+## 0.6.0
+
+Checked against EmDash 1.8.0: on the public example's website upgraded to 1.8.0 (`site`,
+`discover`, `admin-map`, `coverage`, all 59 of its screenshots, `check`), and on a fresh copy of
+EmDash's Cloudflare portfolio starter (`site`, `sample:export`, `discover`, `admin-map`).
+
+**Seeds with local images work on EmDash 1.8.** From 1.8.0, applying a seed checks each entry
+against its fields. The kit takes local image files out of the seed and uploads them once the
+site is set up, and the field was empty until then: a required image, such as a gallery row's,
+made EmDash reject the whole seed. The field now holds a stand-in that the upload replaces.
+
+**EmDash 1.8's Cloudflare starters** use `cloudflare.config.ts` (the Cloudflare CLI's config)
+instead of `wrangler.jsonc`, and keep their local data in `.cloudflare/state`. The kit reads both:
+- screenshots block the live site's addresses found there too: custom domains, routes and
+  `EMDASH_SITE_URL`
+- the local copy's note about remote bindings looks there as well
+- `sample:export` lists the databases in `.cloudflare/state`, and fetches R2 media from it
+
+**Checklist** (`kit/checklist/emdash-admin.json`), notes for 1.8.0:
+- Menus: the new menu editor. **Add items** picks from each collection and taxonomy, listing
+  pages, custom links and headings; each item has a **⋯** menu, and items can be dragged.
+  Menus' cover now names categories, listing pages and headings.
+- Settings › Cache, for Admins, among the developers' areas.
+- A dark mode variant for images in rich text and in a list's rows. The field kinds item covers
+  dark mode variants.
+- The 404 Errors tab's notice when a site turns 404 logging off.
+
+**Field tables** say when a field can have a dark mode variant (an image field, an image in a
+list's rows, the images in a rich text field), and `discover` reports when that changes.
+
+**Playbooks:** 02 names `cloudflare.config.ts`; 03's role map holds for 1.8 (checked against its
+admin); 05 has selectors for the new menu editor.
+
+**EmDash's fixes:** the three EmDash bugs the kit works around are fixed. `$media.file` on
+Cloudflare and images inside rich text in `export-seed` were fixed in 1.7.1, and the links
+between translated terms in `export-seed` in 1.8.0. The kit keeps its workarounds for sites on
+older versions; its comments say which version fixed each.
+
+**Updating a guide**
+- When the website moves to EmDash 1.8, rewrite the menu article and retake its screenshots: the
+  editor is new. [07 Refresh](kit/playbook/07-refresh.md) covers the rest.
+- Run `npm run discover`: field tables now mention dark mode variants.
+
+## 0.5.0
+
+Fixes from two new example guides on EmDash 1.7.1: EmDash's blog starter, written by Gemini 4
+Neon High in Google's Antigravity CLI, and its portfolio starter, written by Claude Sonnet 5.5
+in Claude Code. Reviews of both found most of their mistakes in what each role can see: the
+local copy signs in as an Admin, and the agents described the Admin's admin.
+
+**What each role sees** (`kit/playbook/03-plan.md`): a new section with EmDash 1.7's sidebar
+for each role, where people who aren't Admins find their own settings (the account menu), the
+editor panels and toolbar that depend on the role, and where to check this in the installed
+EmDash (`rbac.ts`, and the admin's sources in its source maps). Playbook 05 asks captions to
+say when a shot shows something only Admins see.
+
+**The local copy runs in UTC**, as hosted servers do. Dates the website's pages print came out
+in the developer's own time zone, so website screenshots of a blog gave it away. The admin's
+times in screenshots were already in the website's time zone.
+
+**Screenshots** (`npm run shots`):
+- A website shot whose page keeps the dev server busy for more than a minute loads it again.
+  On a first start, EmDash 1.7's toolbar icons kept the first signed-in shot past its 2-minute
+  limit; once compiled, the page loads in seconds.
+- `kit/playbook/05-screenshots.md`: role selectors for tabs and icon buttons, since a `text=`
+  click can miss and the shot is still taken; menus that open upward from a crop; collapsed
+  panels; EmDash's autosave after typing, which shots block ("Failed to fetch"); hover lost
+  when the window is resized; `pad` and `main` in admin crops; a panel's top border; the
+  website's fixed header.
+
+**`admin-map`** maps each collection's list and one of its entries (before, only the first
+collection's), and records the bar above every screen and the account menu. It no longer
+records EmDash's welcome dialog in place of a screen: the dismissal now finishes before the
+command blocks requests that change things.
+
+**Check** names an article whose frontmatter has an unquoted value with a colon in it
+(`description: The hero: headline and buttons`), with the line and the fix, before building.
+The build's own error named neither.
+
+**Playbook and templates**
+- 02: a short path when the seed is the content; `sample/local-data.mjs` runs once per fresh
+  database, so a change to it needs `npm run site -- reset`.
+- 03: `richText` in `model.json` is EmDash's name for a plain multi-line text field; and admin
+  areas a site doesn't use but readers still see get a mention in one place.
+- `kit/templates/local-data.mjs`: an owner for seeded entries, a byline credited on an entry,
+  and comments from visitors.
+- The checklist's 1.7.0 Dashboard note: Scheduled shows only while something is scheduled, and
+  Users only to Admins.
+
+**Updating a guide**
+- Retake website screenshots that show dates: they now come out in UTC.
+- Check what the guide says each role can do against 03's new section.
+
+## 0.4.1
+
+Fixes from the example guide's refresh to EmDash 1.7, written by GLM 5.3 Flash in opencode.
+
+**Comments for colleagues** (`kit/checklist/emdash-admin.json`): the checklist now says plainly
+that comments on selected text, images and blocks work only in the entry's own rich text fields.
+In a rich text field inside a block of a blocks field, such as a Text block's Body, only the
+whole entry and its fields take comments. The agent read the old wording as the opposite.
+
+**The local copy** (`npm run site`): when `astro dev` exits before it's ready, which can happen
+right after a reset stops the old server, the kit tries once more a few seconds later. If it
+fails again, the message ends with the last lines of the dev server's log, where the cause is
+(before, only astro's "exited before becoming ready").
+
+**Screenshots** (`npm run shots`):
+- A failed action names its step, for example `action 3 of 4, ["click","text=Enter"]`, and says
+  what to check. Actions and `selector` crops give up after 10 seconds, not 30.
+- `kit/playbook/05-screenshots.md`: things that load the first time they're opened can need 3 to
+  4 seconds; a block's menu opens from its **⋯** button (`[aria-label='Hero actions']`); move a
+  list's highlight to the item the article names; try new clicks in a throwaway
+  `shots/probe.mjs`; and in EmDash 1.7, click the editor's title (`['click', 'h1']`) so focus
+  left in a field doesn't show its comment button.
+
 ## 0.4.0
 
 Checked against EmDash 1.7.0, and sample content keeps the images inside blocks, rich text and

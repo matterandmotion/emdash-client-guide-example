@@ -50,20 +50,60 @@ EmDash version and website commit it came from. After renaming or removing a sho
   starts with it off.
 - **The sign-in page,** with `signedOut: true, path: '/_emdash/admin'`.
 - **The whole admin sidebar:** the default window cuts it off before its last links. In EmDash
-  1.6 and 1.7, `height: 920` shows it down to **Settings**.
+  1.6 to 1.8, `height: 920` shows it down to **Settings**.
 - **A part of the editor by `selector`:** add `grow: true, block: 'center'` so the editor's
-  sticky bar stays out of the picture.
-- **One block of an entry,** in EmDash 1.6 and 1.7: `selector: "[data-block-key='<key>']"` with
+  sticky bar stays out of the picture. In the admin, `pad` applies only with `grow`. `main` is
+  the admin's scrolling area, so `selector: 'main'` stops at the window's height: make the
+  window taller instead.
+- **A panel** can show its own top border along the top edge; `pad: -1` trims it.
+- **The website's fixed header:** a `selector` hides fixed bars around the part it crops, so
+  crop to the header itself (`selector: '.site-header'`), or take a short window.
+- **One block of an entry,** in EmDash 1.6 to 1.8: `selector: "[data-block-key='<key>']"` with
   `grow: true, block: 'center'`, where `<key>` is the block's `_key` in the entry's content (in
   `sample/seed.json`). Expand it first with `actions`. `row` reaches only a collection's own
   lists; for a row of a list inside a block, expand the row and capture the block.
 - **Menus and dialogs**, with `actions`, for example
   `[['click', "button:has-text('Dev Admin')"], ['wait', 800]]`.
+  - Something that loads the first time it's opened can take 3 to 4 seconds, such as the
+    comment threads (EmDash 1.7 and later) in the website's Edit mode. Wait for it (`['wait', 4000]`) and look
+    at the shot.
+  - A block's menu in the editor: click its **⋯** button, `[aria-label='<Block> actions']`
+    (for example `Hero actions`). From EmDash 1.7 the drag handle opens the same menu, hanging
+    from the left.
+  - A menu's items in EmDash 1.8: **Add items** is `button:has-text('Add items')`; an item's
+    **⋯** menu is `[aria-label='Actions for <label>']` (for example `Actions for Pricing`), and
+    its entries are `[role='menuitem']:has-text('Edit')`. Open the menu first with
+    `['click', 'text=<menu label>']` from `/_emdash/admin/menus`.
+  - In a list with a highlighted item (a search, a menu), readers take the highlight for the
+    choice. Move it to the item the article names, for example with `['press', 'ArrowDown']`.
+  - To work out the clicks for a screen you haven't shot before, try them in a throwaway list
+    (`shots/probe.mjs`) and look at the pictures. Then delete the list and
+    `src/assets/screens/probe/`. Selectors by visible text or by a button's label
+    (`text=Show comments`, `[aria-label='Show comments']`) keep working best across versions.
+  - A `text=` click can land on a label that does nothing, and the shot is still taken. For
+    tabs use `[role='tab']:has-text('404 Errors')`; for a button with an icon,
+    `role=button[name="Schedule" s]`.
+  - A menu that opens upward from a `selector` crop is cut off: take the window, or crop to an
+    element that holds both.
+  - A collapsed panel (such as Revisions) needs a click on its heading before `panel:` can
+    show its content.
+  - Typing (`press`, a `/` in rich text) starts EmDash's autosave two seconds later. Shots
+    block the save, and EmDash then shows "Failed to fetch" at the top. Keep the wait after the
+    last key under 1.5 seconds.
+  - Something that shows only while the pointer is over it (a row's handle and **⋯**) is lost
+    when the kit resizes the window for `grow`, `field` or `fields`. Describe it in words, or
+    take the window.
 - **Show the state the article describes.**
   - For a draft: the sample keeps only published entries, so make a draft change on one entry
     in `sample/local-data.mjs` (see the template).
   - For an empty field: pick an entry where it's empty.
   - If no entry can show it, describe it in words instead of faking it.
+
+## Whose view
+
+The local copy signs in as an Admin, so every admin shot is the Admin's view. When a shot shows
+something readers with other roles don't see (Settings in the sidebar, the Ownership panel),
+say so in its caption or the text around it ([03](03-plan.md#what-each-role-sees)).
 
 ## What can't be shown
 
@@ -83,6 +123,10 @@ button, or the confirmation dialog before it's confirmed, and describe the resul
   `wait: '<a selector for what should show>'`, or an `['wait', 1500]` step
 - no sliver of the part above or beside it shows at an edge. Set a smaller `pad` (`0` for none),
   or capture an element inside the part
+- no button shows that only focus brings out. The kit moves the pointer away after the actions,
+  but focus stays where the last click left it. From EmDash 1.7 a field's comment button shows
+  while focus is inside the field, for example over **Collapse all** after **Expand all**. End
+  with `['click', 'h1']`, the entry's title in the editor's bar, to move focus out of the fields
 - **nothing private is in it**
 
 Be most careful with these screens. Crop them to what the article needs, or leave them out:
